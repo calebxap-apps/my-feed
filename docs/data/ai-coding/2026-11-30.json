@@ -1,0 +1,67 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:01:11.283Z",
+  "summarizer": "claude",
+  "candidateCount": 30,
+  "headline": "Antigravity 쿼터 소모와 Claude의 천문 발견 소식",
+  "items": [
+    {
+      "title": "Antigravity ACP, custom-agent 쿼터 4배 소모",
+      "summary": "Google Antigravity에서 ACP로 \"custom-agent\"를 쓰면 토큰당 쿼터가 4배 소모된다는 글이 Hacker News에서 613 추천을 받았어요. 이 도구로 에이전트를 돌리는 분은 쿼터가 빨리 줄 수 있으니 사용량을 확인해 보세요.",
+      "tag": "코딩",
+      "source": "Hacker News",
+      "originalTitle": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "discussion": "https://news.ycombinator.com/item?id=50686688",
+      "at": "2026-11-30T03:01:11.283Z"
+    },
+    {
+      "title": "Claude와 함께 왜소행성 후보를 발견",
+      "summary": "Rubin Observatory의 2025년 관측 자료에서 흔적을 찾았고, 분석 중 출시된 Claude 모델 Fable 5.2가 궤도 코드의 버그를 찾아 과거 관측과 연결했다고 해요. 약 500억 개 궤도를 과거 영상과 대조해 2013~2019년 영상 13장과 2025년 관측을 잇는 12년 궤적을 확보했고, 지름 최선 추정치는 약 590km라고 해요. AI에게 코드 검토와 대규모 계산을 맡긴 사례로 참고할 만해요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "Claude와 내가 왜소행성 후보를 발견했다",
+      "url": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-11-30T03:01:11.283Z"
+    },
+    {
+      "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+      "summary": "코드를 AI가 싸게 쓰는 시대에는 같은 일을 AI보다 내가 더 잘할 수 있는 것이 무엇인지가 중요하다는 글이에요. 코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 다시 만들거나 불필요한 방어 코드를 넣는다고 해요. 그래서 코드베이스를 깊이 이해하고 에이전트에 반대할 판단력이 필요하다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "AI보다 잘하는 일이 하나는 있어야 한다",
+      "url": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-11-30T03:01:11.283Z"
+    },
+    {
+      "title": "소프트웨어는 죽었거나 죽어가고 있다",
+      "summary": "Claude Apps로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되어 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어졌다는 주장이에요. 5명 미만이 쓰는 소프트웨어는 사 쓰기보다 AI로 직접 만드는 쪽으로 옮겨 갈 수 있다고 봐요. 바이브코딩으로 앱을 만드는 분이 읽어 볼 만한 전망이에요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+      "url": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-11-30T03:01:11.283Z"
+    },
+    {
+      "title": "Anthropic 암호해독 돌파 주장과 MIT 워크숍",
+      "summary": "Andrew Curran이 Anthropic이 이론적 암호해독에서 큰 진전을 이뤘고, 11월 17일 MIT CSAIL 비공개 워크숍에서 발표됐다고 주장했어요. 근거는 워크숍 패널 제목이 'Understanding the Anthropic results'에서 'Discussion'으로 바뀐 점이에요. 변경 이유와 결과의 구체적 내용은 공개되지 않았고, 공식 발표는 예고만 있었다고 해요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+      "url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-11-30T03:01:11.283Z"
+    },
+    {
+      "title": "무슨 일이 일어나는지 이해하는 것의 중요성",
+      "summary": "Hacker News에서 534 추천을 받은 글로, 제목은 시스템이 어떻게 동작하는지 이해하는 것이 중요하다는 내용이에요. AI에게 코드를 맡기는 작업 방식에서도 생각해 볼 주제예요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "The importance of understanding what is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "discussion": "https://news.ycombinator.com/item?id=50682381",
+      "at": "2026-11-30T03:01:11.283Z"
+    }
+  ]
+}
