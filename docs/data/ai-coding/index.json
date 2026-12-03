@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-03",
+    "count": 10,
+    "headline": "Claude Code에 웹 MCP 추가와 파일 보기 기능이 들어왔어요"
+  },
+  {
     "date": "2026-12-02",
     "count": 6,
     "headline": "Anthropic 이용 정지 사례와 Hetzner 추론 API 소식"
