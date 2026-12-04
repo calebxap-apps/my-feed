@@ -1,0 +1,93 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T03:01:24.929Z",
+  "summarizer": "claude",
+  "candidateCount": 50,
+  "headline": "Codex 클라우드 채팅과 Claude Code 관리 기능이 업데이트됐어요",
+  "items": [
+    {
+      "title": "Codex 0.174.0: 클라우드 채팅과 /status 개편",
+      "summary": "Codex 터미널에서 codex --cloud 로 클라우드 채팅을 시작하고, codex resume --cloud 로 다시 열 수 있게 됐어요. 로컬 작업과 클라우드 작업을 Agent Command Center에서 함께 볼 수 있어요. /status 는 사용량, 한도, 현재 채팅의 권한을 탭으로 보여줘요.",
+      "tag": "코딩",
+      "source": "Codex 업데이트",
+      "originalTitle": "0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "Claude Code v2.1.336 업데이트",
+      "summary": "Anthropic Enterprise Admin Console로 관리하는 조직에 훅과 상태 줄 설정을 적용할 수 있게 됐어요. Amazon Bedrock 등의 연결에 기본 주소(base URL)를 지정할 수 있고, /help 명령 목록에 검색이 생겼어요. 자동 압축이 중단될 때 알려 주는 안내 줄도 추가됐어요. 개인 개발자에게는 /help 검색과 압축 안내가 주로 해당돼요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+      "summary": "주요 오픈 웨이트 모델은 가중치를 공개한 시점에, 독점 모델이 약 2~6개월 전에 도달한 성능을 보인다고 해요. 12월 3일 기준 폐쇄형 선두는 Claude Fable 5.2(368점), 오픈 웨이트 선두는 Kimi K3.1 Pro(337점)예요. Artificial Analysis Progress Index v1 기준이고, 이 점수를 Claude Fable 5.1이 먼저 낸 시점은 12월 3일 기준 93일 전이에요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+      "url": "https://news.hada.io/topic?id=38323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "터미널 앱 Rex, 누구나 무료로 사용 가능",
+      "summary": "터미널 멀티플렉서 Rex가 초대나 계정 없이 무료로 공개됐어요. 앱을 닫거나 연결이 끊겨도 서버에서 작업이 계속 실행되고, 다른 기기에서 같은 세션에 이어 접속할 수 있어요. Activity Mode에서는 입력을 기다리는 에이전트 세션을 한눈에 보고 돌아가 답할 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Superlogical의 터미널 앱 Rex, 초대 없이 무료로 이용 가능",
+      "url": "https://news.hada.io/topic?id=38324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash를 RTX 4090 한 장에서 실행",
+      "summary": "Axel Engine이 7,480억 파라미터의 DeepSeek-V4.1-Flash를 재양자화 없이 RTX 4090 24GB 한 장과 CPU 소켓 하나로 실행했다고 해요. 호스트 메모리는 468.1GiB를 썼어요. 디코딩 평균 속도는 초당 78.76토큰이고, 짧은 산문·코딩 요청 18개의 평균은 초당 42.81토큰이었어요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "수정하지 않은 7,480억 파라미터 DeepSeek-V4.1-Flash를 RTX 4090 한 장에서 실행",
+      "url": "https://news.hada.io/topic?id=38342&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "Declare: 사람과 AI 에이전트를 위한 UI 언어",
+      "summary": "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언하는 UI 전용 언어예요. 언어 명세가 한 파일에 들어갈 만큼 작고, 컴파일러가 어긋난 규칙과 수정 방법을 알려줘서 에이전트가 오류를 고치기 쉽다고 해요. 버튼 처리 같은 로직은 TypeScript로 작성해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+      "url": "https://news.hada.io/topic?id=38335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "Moab: 중앙값 1분 미만의 CI",
+      "summary": "Moab은 코드베이스를 모노레포로 합치고도 CI 시간 중앙값을 1분 미만으로 유지했다고 해요. 이전 실행 시간을 활용해 테스트를 나눠 돌리는 병렬화가 가장 크게 기여했어요. 디스크 캐시와 데이터베이스 스냅샷도 함께 썼다고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "1분 미만의 CI",
+      "url": "https://news.hada.io/topic?id=38331&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "unprompted: AI 코딩 에이전트용 웹 디자인 도구",
+      "summary": "AI 코딩 에이전트가 만든 화면의 뻔한 느낌을 걸러 주는 웹 디자인 엔진이에요. WCAG 기준을 따르는 6가지 디자인 유형, Tailwind v4·shadcn 내보내기, 규칙 25개를 검사하고 고쳐 주는 CLI, MCP 서버를 담고 있어요. GitHub 별 607개를 받았어요.",
+      "tag": "코딩",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "mocasus/unprompted — Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "url": "https://github.com/mocasus/unprompted",
+      "at": "2026-12-04T03:01:24.929Z"
+    },
+    {
+      "title": "MiniMax-M4 공개",
+      "summary": "MiniMax가 오픈 웨이트 방식의 멀티모달 Mixture-of-Experts 모델 MiniMax-M4를 공개했다고 해요. Hacker News에서 추천 429개를 받았어요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "discussion": "https://news.ycombinator.com/item?id=50747624",
+      "at": "2026-12-04T03:01:24.929Z"
+    }
+  ]
+}
