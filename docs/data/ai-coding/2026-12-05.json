@@ -1,0 +1,86 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T03:01:27.112Z",
+  "summarizer": "claude",
+  "candidateCount": 44,
+  "headline": "Claude Code에 플러그인 설치·백그라운드 스킬이 추가됐어요",
+  "items": [
+    {
+      "title": "Claude Code v2.1.337 업데이트",
+      "summary": "터미널에서 git 주소(git@, https://, owner/repo)를 붙여 넣으면 플러그인을 바로 설치하는 /plugin install이 추가됐어요. 실행 중인 스킬을 Desktop, 클라우드, Remote Control 세션에서 백그라운드로 돌리는 \"Run in background\"도 생겼어요. 스킬 설정의 frontmatter에 background: false를 쓰면 대화 안에서 계속 실행돼요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "Qwen4-35B-A3B 공개",
+      "summary": "Qwen4-35B-A3B 모델이 Hacker News에서 추천 973개를 받았어요. 모델 이름으로 보면 전체 350억 개 중 약 30억 개만 쓰는 구조로 보여요. 성능 수치는 Artificial Analysis 페이지에서 볼 수 있다고 해요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "discussion": "https://news.ycombinator.com/item?id=50755448",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "ECC P-256이 깨졌다는 소식",
+      "summary": "Bruce Schneier가 신뢰할 만한 소식통에게서 ECC P-256이 깨졌다는 말을 들었다고 전했어요. 세부 내용은 알려지지 않았어요. NSA가 양자내성암호(PQC)로 즉시 전환하라고 촉구했고, 하이브리드 키 교환이 필요하면 IETF RFC 10024를 따르라고 권고했다고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+      "url": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "빅테크를 나와 AI로 만드는 경험담",
+      "summary": "하드웨어 설계 엔지니어로 23년을 일한 저자가 4월에 빅테크를 떠났어요. 코딩 에이전트와 함께 혼자 공학 물리 엔진을 만들고 있다고 해요. 추천 837개를 받은 글로, 비개발자 출신이 에이전트로 첫 소프트웨어를 만든 과정을 볼 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "discussion": "https://news.ycombinator.com/item?id=50754860",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "CleanYourTV: Claude Code로 TV 광고 제거",
+      "summary": "Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하는 오픈소스 프로젝트예요. Claude Code 같은 코딩 어시스턴트에 프롬프트를 주면 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고, 스크린샷으로 결과를 검증해요. 변경 전 백업과 복원 스크립트를 만들어 되돌릴 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+      "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "GCP AI 알림이 10시간 늦어 7만 6천 달러 청구",
+      "summary": "GCP의 20분 주기 AI 비용 알림이 10시간 늦게 울려 7만 6천 달러가 청구됐다는 글이에요. 추천 574개를 받았어요. AI API를 붙여 앱을 만들 때 비용 한도와 알림을 직접 확인해 두라는 참고가 돼요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "discussion": "https://news.ycombinator.com/item?id=50760520",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "FLUX 3.1 Image 공개",
+      "summary": "Black Forest Labs가 이미지 생성·편집 모델을 공개했어요. 1MP 이미지는 3초, 16MP 이미지는 15초 미만에 생성해요. 1MP당 가격은 fast 모드 0.015달러, quality 모드 0.030달러이고, 지정한 영역만 바꾸는 마스크 편집을 지원해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+      "url": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-05T03:01:27.112Z"
+    },
+    {
+      "title": "Artificial Analysis v5 리더보드 개편",
+      "summary": "새 모델이 나올 때마다 엔지니어들이 확인하는 AI 리더보드가 v5로 다시 만들어졌어요. Latent Space가 공동 창업자들과 개편 과정을 이야기한 편이에요. 모델을 비교할 때 보는 기준이 바뀌었는지 확인해 볼 만해요.",
+      "tag": "읽을거리",
+      "source": "Latent Space",
+      "originalTitle": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "at": "2026-12-05T03:01:27.112Z"
+    }
+  ]
+}
