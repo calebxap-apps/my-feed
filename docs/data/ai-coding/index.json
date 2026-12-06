@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-06",
+    "count": 9,
+    "headline": "Mistral Vibe 출시, 암호 취약점 공동 성명 발표"
+  },
+  {
     "date": "2026-12-05",
     "count": 8,
     "headline": "Claude Code에 플러그인 설치·백그라운드 스킬이 추가됐어요"
@@ -293,10 +298,5 @@
     "date": "2026-10-08",
     "count": 8,
     "headline": "GPT-6 출시, Claude Haiku 5.5 공개, Chrome의 JPEG XL 지원"
-  },
-  {
-    "date": "2026-10-07",
-    "count": 3,
-    "headline": "소형 의사결정 모델 Strands Decider 2B 공개"
   }
 ]

@@ -1,0 +1,92 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:01:46.300Z",
+  "summarizer": "claude",
+  "candidateCount": 37,
+  "headline": "Mistral Vibe 출시, 암호 취약점 공동 성명 발표",
+  "items": [
+    {
+      "title": "Mistral Vibe: 대규모 코드베이스용 코딩 에이전트",
+      "summary": "Mistral이 Le Chat을 이어받아 업무용 AI 채팅과 코딩 에이전트를 하나로 합친 Vibe를 내놓았어요. 여러 파일에 걸친 기능을 테스트, 타입, 문서와 함께 만들 수 있다고 해요. 팀이 오프라인인 동안 코드를 쓰고 테스트한 뒤 PR을 여는 비동기 에이전트도 지원한다고 해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "thrift-mode: 서브에이전트 잔일을 싼 모델로",
+      "summary": "Claude Code 서브에이전트 호출을 보고 작업을 나눠 주는 플러그인이에요. 찾기·목록·세기는 Haiku, 이동·이름 바꾸기·집계·서식은 Sonnet에 넘기고, 판단·설계·구현은 지금 모델이 맡아요. 사용 한도가 빨리 닳는 분이 참고할 만해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+      "url": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "기업을 위한 코딩 에이전트 보안 가이드",
+      "summary": "모델의 위험 판단에만 맡기지 말고 실행 전 검사, 격리 환경, 중앙 정책을 겹쳐 쓰라는 가이드예요. 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 움직이므로 작업별 최소 권한과 짧은 수명의 자격 증명이 필요하다고 해요. Claude Code의 권한 규칙, 훅, 샌드박스, 외부 통신 허용 목록도 다뤄요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "기업을 위한 코딩 에이전트 보안 가이드",
+      "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "Anthropic·OpenAI, 암호 기술 취약점 공동 성명",
+      "summary": "두 회사가 인터넷에서 쓰이는 일부 암호 기술의 취약점을 보고했어요. NIST의 양자내성암호 표준은 영향을 받지 않으며, 두 회사는 이 표준으로의 빠른 전환을 지지한다고 해요. 취약점은 미공개 모델을 시험하던 중 발견했고 미국 정부에 먼저 알렸다고 해요.",
+      "tag": "연구",
+      "source": "OpenAI",
+      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "OpenSSH 기본 키 유형을 ECDSA NISTP384로 변경",
+      "summary": "ssh-keygen이 기본으로 만드는 키가 Ed25519에서 ECDSA NISTP384로 바뀌는 커밋이 반영됐어요. 기본 비트 수도 256에서 384로 늘었어요. 새 SSH 키를 만들 때 기본값이 달라질 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "OpenSSH: 기본 생성 키 유형을 ECDSA NISTP384로 변경",
+      "url": "https://news.hada.io/topic?id=38426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "P-256은 아마도 안전하지 않을 것이다",
+      "summary": "P-256의 보안 강도가 기대했던 128비트보다 낮을 가능성이 있다는 글이에요. 다만 이를 설명하는 공개 논문은 없고, 근거는 암시와 간접 전언에 머문다고 해요. 암호 해독이 곧 실제 키 탈취는 아니고, 실제 공격 비용도 알려지지 않았다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "P-256은 아마도 안전하지 않을 것이다",
+      "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "ESLint를 Rust로 다시 쓰지 않는 이유",
+      "summary": "ESLint 유지관리자는 전임 인력이 없고 가장 활발한 팀원도 주 10시간 정도만 쓴다고 밝혔어요. 그래서 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선이 현실적이라고 봤어요. AI를 써도 재작성에는 상당한 조율과 검증이 필요하다는 입장이에요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+      "url": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+      "summary": "Rust 확산은 모두가 Rust로 옮기는 흐름이라기보다, 기존 언어를 유지하면서 코드를 처리하는 도구를 바꾸는 형태라는 글이에요. 코딩 에이전트가 낯선 언어의 진입 부담을 줄이고 생성 코드를 검증하는 도구의 가치를 높인다고 봐요. 그래도 모든 앱을 Rust로 다시 쓸 이유는 아니라고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+      "url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-06T03:01:46.300Z"
+    },
+    {
+      "title": "openai/mcpfs: MCP 파일시스템 도구",
+      "summary": "OpenAI가 MCP 파일시스템 도구 저장소 mcpfs를 공개했어요. Rust로 작성됐고 GitHub 별이 1,779개예요. 에이전트에 파일 접근을 붙일 때 참고할 수 있어요.",
+      "tag": "코딩",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "openai/mcpfs — MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "at": "2026-12-06T03:01:46.300Z"
+    }
+  ]
+}
