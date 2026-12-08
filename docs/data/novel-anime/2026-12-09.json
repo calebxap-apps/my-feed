@@ -1,0 +1,20 @@
+{
+  "channel": "novel-anime",
+  "mode": "event",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T18:01:04.220Z",
+  "summarizer": "claude",
+  "candidateCount": 1,
+  "headline": "12월 9일 시즌 4 정리 라이브 Q&A가 열려요",
+  "items": [
+    {
+      "title": "시즌 4 정리 라이브 Q&A (앤드루 피터슨·J. 크리스 월)",
+      "summary": "윙페더 사가 시즌 4 공개를 맞아 공식 유튜브에서 라이브 방송을 해요. 원작 소설 작가 앤드루 피터슨과 쇼러너 J. 크리스 월이 출연해요. 방송은 12월 9일 수요일 오후 6시 15분(미국 중부시간 기준)에 시작해요. 시즌에서 가장 큰 장면들을 돌아보고, 제작 뒷이야기를 나누며, 시청자 질문에 실시간으로 답한다고 해요. 질문은 댓글로 미리, 또는 방송 중에 남길 수 있어요.",
+      "tag": "영상",
+      "source": "윙페더 공식 유튜브",
+      "originalTitle": "Wingfeather Saga Season 4 Recap: Live Q&A with Andrew Peterson and J. Chris Wall",
+      "url": "https://www.youtube.com/watch?v=G6EjNyDs3DA",
+      "at": "2026-12-08T18:01:04.220Z"
+    }
+  ]
+}
