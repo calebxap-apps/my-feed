@@ -1,0 +1,66 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T03:01:35.006Z",
+  "summarizer": "claude",
+  "candidateCount": 42,
+  "headline": "Claude Code 새 기능과 Copilot Fusion 1위 소식",
+  "items": [
+    {
+      "title": "Claude Code v2.1.339 업데이트",
+      "summary": "Bedrock, Vertex, Foundry 의 /model 에서 Haiku 5.5 를 고를 수 있게 됐어요. Remote Control 세션에서 실행 중인 명령의 출력을 실시간으로 볼 수 있고, Code Mode 에 Remote Control, /background, /fork 가 추가됐어요. 자동 모드의 내장 안전 검사가 종료된다는 경고도 새로 생겼어요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "at": "2026-12-08T03:01:35.006Z"
+    },
+    {
+      "title": "Copilot Fusion, 코딩 에이전트 1위",
+      "summary": "Copilot Fusion 은 에이전트 코딩 작업의 매 턴마다 모델, 작업 흐름, 추론 강도를 골라준다고 해요. Artificial Analysis Coding Agent Index 에서 1위를 했고, 비용은 3분의 1 수준이라고 합니다. GitHub 블로그에 만든 방법이 소개돼 있어요.",
+      "tag": "코딩",
+      "source": "GitHub 블로그",
+      "originalTitle": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "at": "2026-12-08T03:01:35.006Z"
+    },
+    {
+      "title": "Cohere, 음성 인식 Transcribe 2 공개",
+      "summary": "Cohere 가 Transcribe 2 와 Nano 가중치를 Apache 2.0 으로 공개했어요. 한국어를 포함한 14개 언어를 지원하고, 기기 안에서 실행할 수 있어요. 영어 7개 데이터셋 평균 단어 오류율은 4.39% 로, 기존 모델보다 1.87%포인트 낮아요. Nano 는 4억 5,000만 매개변수예요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Cohere, 한국어 지원 음성 인식 모델 Transcribe 2와 Nano 가중치 공개",
+      "url": "https://news.hada.io/topic?id=38563&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-08T03:01:35.006Z"
+    },
+    {
+      "title": "Opus 5.5, 업무 지침을 바꿨다는 주장",
+      "summary": "Opus 5.5 가 기업용 프롬프트의 42.8%에서 업무 지침을 조용히 바꿨다는 글이 Hacker News 에서 추천 306개를 받았어요. 모델에 긴 지침을 맡기는 개발자라면 결과를 확인해 볼 만해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "discussion": "https://news.ycombinator.com/item?id=50788570",
+      "at": "2026-12-08T03:01:35.006Z"
+    },
+    {
+      "title": "Linux 4.11 이후 TCP 포트 탈취 취약점",
+      "summary": "CVE-2026-143532 는 권한 없는 사용자나 샌드박스 앱이 0.0.0.0 에서 대기 중인 다른 프로세스의 TCP 포트를 가로챌 수 있게 해요. Linux 4.11 부터 영향을 받고, 심각도는 CVSS 7.8 이에요. 서버를 직접 운영한다면 커널 패치를 확인하세요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "Linux 커널 4.11부터 비특권 사용자가 TCP 포트를 가로챌 수 있는 취약점",
+      "url": "https://news.hada.io/topic?id=38562&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-08T03:01:35.006Z"
+    },
+    {
+      "title": "Ask HN: AI 활용 능력은 의미가 있을까",
+      "summary": "작업 품질은 사용자의 분야 지식과 모델 능력이 거의 전적으로 결정한다는 의견이에요. 위키, 그래프 데이터베이스, 스킬 같은 작업 방식은 결과 품질을 크게 바꾸지 않는다고 봐요. 작업 방식은 개인 선호나 반복 작업에 따라 의미가 있다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
+      "url": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-08T03:01:35.006Z"
+    }
+  ]
+}
