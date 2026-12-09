@@ -1,0 +1,67 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T15:31:49.552Z",
+  "summarizer": "claude",
+  "candidateCount": 29,
+  "headline": "Cloudflare CLI 1.0 출시, Claude 암호 해독 연구 금지",
+  "items": [
+    {
+      "title": "Cloudflare CLI(cf) 1.0 정식 출시",
+      "summary": "Cloudflare가 cf 1.0을 정식 출시하고 신규·기존 프로젝트 모두에 기본 CLI로 권장한다고 해요. Cloudflare API 스키마에서 생성한 2,900개 이상의 명령을 제공하고, JSON 출력과 요청 미리보기를 지원해 코딩 에이전트와 함께 쓰기 좋아요. cloudflare.config.ts로 설정을 TypeScript로 작성하고 검증할 수도 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Cloudflare CLI (cf) 1.0 정식 출시",
+      "url": "https://news.hada.io/topic?id=38665&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T15:31:49.552Z"
+    },
+    {
+      "title": "Anthropic, Claude 암호 해독 기법 개발 금지",
+      "summary": "Anthropic이 Claude 이용 정책과 사이버 안전장치를 강화했어요. 실제 시스템에서 널리 쓰이는 암호를 깨는 새로운 방법을 개발하거나 그 바탕이 되는 수학 문제를 풀려는 시도가 금지돼요. 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용되고, Opus 세션의 0.006% 미만에 영향을 줄 것으로 예상된다고 해요. 앱에 암호화를 추가하거나 구현 버그를 고치는 작업은 제한 대상이 아니에요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Anthropic, Claude에서 널리 쓰이는 암호를 깨는 새 기법 개발 금지",
+      "url": "https://news.hada.io/topic?id=38666&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T15:31:49.552Z"
+    },
+    {
+      "title": "하루치: Claude Code 기록을 일일 보고로",
+      "summary": "Claude Code 대화 기록, git 커밋, 크롬 방문 기록을 날짜별로 모아 프로젝트별 일일 보고로 정리해 주는 로컬 오픈소스 도구예요. Node 22.13 이상에서 npx 명령 한 줄로 설치할 수 있다고 해요. Claude Code로 작업한 내용을 돌아볼 때 참고할 만해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
+      "url": "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T15:31:49.552Z"
+    },
+    {
+      "title": "존 카맥, AI 반대 동기가 궁금하다",
+      "summary": "존 카맥은 생성형 AI에 반대하는 이유가 생계 우려만으로는 설명되지 않는다고 말했어요. 도구의 발전은 늘 창작의 일부였고, 사회 전체로는 이익이 비용보다 크다고 본다고 해요. Hacker News에서 추천 329개를 받은 글이에요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "discussion": "https://news.ycombinator.com/item?id=50812260",
+      "at": "2026-12-09T15:31:49.552Z"
+    },
+    {
+      "title": "TPDE로 rustc 디버그 빌드 속도 높이기",
+      "summary": "TPDE는 LLVM과 같은 IR을 쓰는 대체 코드 생성 백엔드로, 디버그 빌드에서 백엔드 작업을 LLVM보다 10~20배 빠르게 처리한다고 해요. 다만 초기 통합에서는 직렬 IR 생성이 병목이라 전체 컴파일 시간은 거의 줄지 않았어요. IR 생성을 병렬화하자 LLVM 사용 시에도 시간이 32% 단축됐다고 해요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "TPDE로 rustc 속도 높이기",
+      "url": "https://news.hada.io/topic?id=38668&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T15:31:49.552Z"
+    },
+    {
+      "title": "Anneal: Lean 4로 Rust 형식 검증",
+      "summary": "Anneal은 Rust 프로그램과 명세, 증명을 함께 검증하는 도구예요. 타입 검사만으로 보장하기 어려운 unsafe 코드의 안전성과 개발자 정의 계약을 기계적으로 검증하는 것이 목표라고 해요. Hacker News에서 추천 572개를 받았어요.",
+      "tag": "연구",
+      "source": "Hacker News",
+      "originalTitle": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "discussion": "https://news.ycombinator.com/item?id=50818064",
+      "at": "2026-12-09T15:31:49.552Z"
+    }
+  ]
+}
