@@ -1,0 +1,85 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T03:01:48.642Z",
+  "summarizer": "claude",
+  "candidateCount": 49,
+  "headline": "Codex에 앱 데모 녹화 플러그인과 클라우드 실행 기능이 추가됐어요",
+  "items": [
+    {
+      "title": "Codex Capture 플러그인 공개",
+      "summary": "Codex가 실행 중인 앱을 직접 조작해 스크린샷이나 짧은 데모 영상을 만드는 Capture 플러그인이 나왔어요. 대화 중에 @Capture로 보여줄 장면을 지정하면 Codex가 조작과 녹화, 편집까지 맡는다고 해요. 리뷰어가 브랜치를 체크아웃하지 않아도 PR에서 화면 변화를 볼 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+      "url": "https://news.hada.io/topic?id=38633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "Codex 0.175.0 업데이트",
+      "summary": "codex exec --cloud로 스크립트에서 클라우드 작업을 실행하고, 기존 클라우드 스레드를 이어 가며 결과를 JSON으로 받을 수 있어요. /diff는 하위 폴더에서도 작업 트리 전체의 staged, unstaged, untracked 변경을 보여줘요. 플러그인이 plugin.json에 훅을 선언할 수 있게 됐고, tui.max_conversation_width 설정도 추가됐어요.",
+      "tag": "코딩",
+      "source": "Codex 업데이트",
+      "originalTitle": "0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "Claude Code v2.1.340 업데이트",
+      "summary": "관리자가 조직의 effort 수준을 고정하는 lockedEffortLevel 설정이 추가됐어요. Vertex AI를 쓰는 조직은 /login에서 Google 로그인을 쓸 수 있어요. 붙여넣기 유실, git 응답이 없을 때 멈추는 문제, 이어하기 시 메시지 누락 등도 고쳤어요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "로컬 LLM으로 개발할 수 있을까",
+      "summary": "로컬 Qwen4 35B A3B와 GPT Terra 6.1을 실제 프런트엔드·백엔드 작업에서 비교한 글이에요. 응답 속도는 비슷했지만 Qwen4는 수정 요청이 더 필요했고, Copilot Review가 보안 문제를 Qwen4 코드에서 2건, GPT 코드에서 0건 찾았다고 해요. 이 작업의 GPT 비용은 약 2달러였어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "로컬 LLM으로 개발할 시대가 왔나?",
+      "url": "https://news.hada.io/topic?id=38628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "gh secure로 저장소 보안 설정",
+      "summary": "GitHub가 공개 저장소의 핵심 보안 설정을 한 번에 켜 주는 무료 명령줄 확장 gh secure를 소개했어요. 직접 만든 앱을 공개 저장소에 올리는 경우 설정 누락을 줄이는 데 도움이 돼요.",
+      "tag": "코딩",
+      "source": "GitHub 블로그",
+      "originalTitle": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "Knuth의 \"Claude와 컴퓨터 프로그래밍의 예술\" 강연 논의",
+      "summary": "Donald Knuth의 강연 \"Claude and The Art of Computer Programming\"을 다룬 글이 Hacker News에서 701점을 받았어요. AI 코딩에 대한 개발자들의 시각을 볼 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "discussion": "https://news.ycombinator.com/item?id=50809071",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "Ask HN: 번아웃이 왔어요",
+      "summary": "AI와 에이전트 코딩으로 할 수 있는 일이 늘어 신나지만, 동시에 경력 중 가장 지쳤다는 개발자의 글이에요. Hacker News에서 678점을 받았어요. 에이전트 코딩을 많이 쓰는 사람들이 공감할 만한 경험담이에요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "discussion": "https://news.ycombinator.com/item?id=50808749",
+      "at": "2026-12-09T03:01:48.642Z"
+    },
+    {
+      "title": "Node.js 12월 9일 보안 업데이트 예정",
+      "summary": "Node.js가 2026년 12월 9일 수요일 또는 그 직후에 보안 업데이트를 낼 예정이에요. 가장 심각한 문제는 HIGH 등급이라고 해요. Node.js로 앱을 만든다면 릴리스 후 업데이트를 확인하세요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
+      "url": "https://news.hada.io/topic?id=38640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-09T03:01:48.642Z"
+    }
+  ]
+}

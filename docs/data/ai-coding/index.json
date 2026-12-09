@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-09",
+    "count": 8,
+    "headline": "Codex에 앱 데모 녹화 플러그인과 클라우드 실행 기능이 추가됐어요"
+  },
+  {
     "date": "2026-12-08",
     "count": 6,
     "headline": "Claude Code 새 기능과 Copilot Fusion 1위 소식"
@@ -293,10 +298,5 @@
     "date": "2026-10-11",
     "count": 5,
     "headline": "Gemini 업무 에이전트와 Vercel Eve 프레임워크 등 5건"
-  },
-  {
-    "date": "2026-10-10",
-    "count": 10,
-    "headline": "Cloudflare의 Deno 인수와 새 에이전트 도구 소식"
   }
 ]
