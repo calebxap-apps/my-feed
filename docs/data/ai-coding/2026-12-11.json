@@ -1,0 +1,57 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T17:19:15.016Z",
+  "summarizer": "claude",
+  "candidateCount": 55,
+  "headline": "Claude Code에 새 설정이 추가되고, 에이전트 보안 글이 화제예요",
+  "items": [
+    {
+      "title": "Claude Code v2.1.341 업데이트",
+      "summary": "모델 요청에 HTTP 헤더를 붙이는 명령을 지정하는 customHeadersHelper 설정이 추가됐어요. 유효 시간이 짧은 토큰이 필요한 게이트웨이를 쓸 때 도움이 돼요. 이미지 누락, 압축 실패, 예약 작업 중복 실행 등 여러 오류도 고쳐졌다고 해요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "at": "2026-12-10T17:19:15.016Z"
+    },
+    {
+      "title": "AI 코딩 에이전트용 샌드박스와 권한 정책",
+      "summary": "승인 창과 명령 차단 목록만으로는 에이전트를 안전하게 막기 어렵다는 글이에요. 에이전트는 2분에 도구 호출을 30번 할 수 있지만 명령 하나를 검토하는 데 15~20초가 걸려서, 결국 읽지 않고 승인하게 된다고 해요. macOS Seatbelt, Docker, microVM으로 실제 경계를 만들고 시험한 결과를 정리했어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
+      "url": "https://news.hada.io/topic?id=38735&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-10T17:19:15.016Z"
+    },
+    {
+      "title": "보안용 판단 모델 비교: Gemini 우세",
+      "summary": "탈취된 도구 호출은 막고 정상 호출은 방해하지 않는 판단 모델을 Gemini, Jev, Clef로 시험했어요. 제목 기준으로는 Gemini가 앞서고, Jev는 새는 부분이 있고, Clef는 비용이 두 배라고 해요. 에이전트에 도구 권한을 줄 때 참고할 만해요.",
+      "tag": "연구",
+      "source": "Latent Space",
+      "originalTitle": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "at": "2026-12-10T17:19:15.016Z"
+    },
+    {
+      "title": "Kimi K3.1 Pro, 사이버 시험 환경에서 Claude Mythos 5와 비슷",
+      "summary": "새 사이버 레인지 평가에서 Kimi K3.1 Pro가 Claude Mythos 5와 비슷한 성능을 냈다고 해요. Hacker News에서 추천 443개를 받았어요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "discussion": "https://news.ycombinator.com/item?id=50826435",
+      "at": "2026-12-10T17:19:15.016Z"
+    },
+    {
+      "title": "System Pattern Atlas: 시스템 패턴 사전",
+      "summary": "시스템 설계 패턴을 애니메이션과 미리보기로 보여주는 사전이에요. 문제 상황, 해결책, 한계를 차례로 이어서 설명해요. AI로 작업하다 만나는 기술적 어려움을 이해하는 데 도움이 된다고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: System Pattern Atlas - 시스템 패턴 사전",
+      "url": "https://news.hada.io/topic?id=38734&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-10T17:19:15.016Z"
+    }
+  ]
+}

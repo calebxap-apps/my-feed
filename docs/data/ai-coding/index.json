@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-11",
+    "count": 5,
+    "headline": "Claude Code에 새 설정이 추가되고, 에이전트 보안 글이 화제예요"
+  },
+  {
     "date": "2026-12-10",
     "count": 6,
     "headline": "Cloudflare CLI 1.0 출시, Claude 암호 해독 연구 금지"
@@ -293,10 +298,5 @@
     "date": "2026-10-13",
     "count": 9,
     "headline": "Codex CLI 상주 데몬 논란, Linus의 Claude Code 활용 소식"
-  },
-  {
-    "date": "2026-10-12",
-    "count": 7,
-    "headline": "컨텍스트 관리와 MCP 도입 사례 등 에이전트 소식"
   }
 ]
