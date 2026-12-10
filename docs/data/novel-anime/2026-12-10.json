@@ -1,0 +1,21 @@
+{
+  "channel": "novel-anime",
+  "mode": "event",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T00:01:05.775Z",
+  "summarizer": "claude",
+  "candidateCount": 1,
+  "headline": "윙페더 공식 채널에 단편 영상 '더건 스머크'가 올라왔어요",
+  "items": [
+    {
+      "title": "윙페더 단편 영상 '더건 스머크'",
+      "summary": "윙페더 공식 유튜브 채널에 2026년 12월 9일 '더건 스머크(Durgan Smirk)'라는 제목의 단편 영상이 올라왔어요. 영상 제목에 '윙페더 단편 영화(A Wingfeather Short Film)'라고 적혀 있어요. 공개된 자막은 짧은 효과음과 감탄사 정도라서, 구체적인 줄거리는 알기 어려워요.",
+      "tag": "영상",
+      "source": "윙페더 공식 유튜브",
+      "originalTitle": "Durgan Smirk | A Wingfeather Short Film",
+      "url": "https://www.youtube.com/watch?v=Hs6p2wFMemI",
+      "translation": "(음악) 아야. 오, 우후!",
+      "at": "2026-12-10T00:01:05.775Z"
+    }
+  ]
+}
