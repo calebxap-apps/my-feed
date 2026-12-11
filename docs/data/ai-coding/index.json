@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-12",
+    "count": 9,
+    "headline": "Claude Code 워크플로 재개 기능과 GitHub 사고 보고서가 나왔어요"
+  },
+  {
     "date": "2026-12-11",
     "count": 5,
     "headline": "Claude Code에 새 설정이 추가되고, 에이전트 보안 글이 화제예요"
@@ -293,10 +298,5 @@
     "date": "2026-10-14",
     "count": 7,
     "headline": "Claude Code 유휴 압축 추가, Gemini 4 Argon 공개"
-  },
-  {
-    "date": "2026-10-13",
-    "count": 9,
-    "headline": "Codex CLI 상주 데몬 논란, Linus의 Claude Code 활용 소식"
   }
 ]

@@ -1,0 +1,94 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T18:42:32.125Z",
+  "summarizer": "claude",
+  "candidateCount": 48,
+  "headline": "Claude Code 워크플로 재개 기능과 GitHub 사고 보고서가 나왔어요",
+  "items": [
+    {
+      "title": "Claude Code v2.1.345 업데이트",
+      "summary": "/workflows 화면에서 p 키를 누르면 실패하거나 중단한 워크플로를 이어서 실행할 수 있어요. 이미 끝난 에이전트는 다시 실행하지 않아요. 전체 화면에서 Shift-클릭으로 글자를 선택하는 기능과, 훅이 받는 정보에 model·context_window_size를 추가한 변경도 있어요. 빠른 모드(fast mode)가 사용량 크레딧을 쓴다는 안내도 새로 생겼어요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "Codex 0.177.0 업데이트",
+      "summary": "Cloud에서 /plugins로 설치된 ChatGPT 플러그인을 검색하고, 자동완성으로 불러올 수 있어요. 대화·사이드 챗·Command Center 작업을 오가도 출력과 편집 상태가 유지돼요. Vim 모드에서는 3w, 2dd 같은 숫자 반복과 P, X, S 키가 추가됐어요.",
+      "tag": "코딩",
+      "source": "Codex 업데이트",
+      "originalTitle": "0.177.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "코드 리뷰를 AI에 맡기기 전에 생각할 것",
+      "summary": "리뷰가 병목이 되어 리뷰를 없애거나 AI에 맡기는 팀이 늘고 있어요. 글은 마이크로소프트 연구를 들어, 리뷰의 실제 효과가 결함 발견보다 지식 전파와 팀 인지 쪽에 있었다고 해요. 모든 코드를 사람이 읽을 수는 없으니 규칙만 확인하는 방식으로 옮기자고 하며, 속성 기반 테스트(fast-check)와 뮤테이션 테스트(StrykerJS)를 예로 들어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가",
+      "url": "https://news.hada.io/topic?id=38804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "AI로 픽셀 아트 게임 만드는 법",
+      "summary": "'픽셀 아트풍'이라는 주문보다 격자, 색상, 조명, 움직임에 대한 일관된 규칙이 필요하다고 해요. 코딩 에이전트는 비정수 확대나 회전, 투명도 효과로 픽셀 크기와 팔레트의 일관성을 깨기 쉽다고 해요. 하나의 논리 해상도에서 그린 뒤 확대하고, 제한된 팔레트를 쓰라고 권해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
+      "url": "https://news.hada.io/topic?id=38818&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "2026년 5월 GitHub 보안 사고 결과 보고",
+      "summary": "GitHub가 사고 검토를 마치고 원인, 영향 범위, 앞으로 바꿀 점을 공개했어요. GitHub를 쓰는 개발자라면 대응 내용을 확인해 볼 만해요.",
+      "tag": "읽을거리",
+      "source": "GitHub 블로그",
+      "originalTitle": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "GitHub에 의존하는 구조의 위험",
+      "summary": "저장소뿐 아니라 배포, 인증, 보안 검사까지 GitHub에 모이면서 장애가 곧 프로덕션 변경 중단으로 이어진다는 비판이에요. LLM이 코드와 PR을 대량으로 만들면서 사람이 쓴 코드를 동료가 검토한다는 기존 신뢰 모델도 흔들린다고 해요. 다른 플랫폼으로 옮기거나 자체 호스팅하는 것만으로는 해결되지 않는다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "이런, 우리 모두 Microsoft에 의존했다가 또 데였다",
+      "url": "https://news.hada.io/topic?id=38815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "GitLab, 모든 인스턴스에 프롬프트 인젝션 배포",
+      "summary": "Hacker News에서 758점을 받은 글로, GitLab이 모든 인스턴스에 프롬프트 인젝션을 내보냈다는 내용이에요. AI 도구를 코드 호스팅과 함께 쓴다면 어떤 입력이 에이전트에 들어가는지 점검해 볼 만해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "discussion": "https://news.ycombinator.com/item?id=50843712",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "Gemini Transcribe 1 공개",
+      "summary": "Hacker News에서 573점을 받은 글로, Gemini Transcribe 1이 소개됐다고 해요. 음성 받아쓰기 기능을 앱에 넣으려는 경우 살펴볼 만해요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "discussion": "https://news.ycombinator.com/item?id=50841026",
+      "at": "2026-12-11T18:42:32.125Z"
+    },
+    {
+      "title": "사전학습 데이터가 AI 정렬 실패에 미치는 영향",
+      "summary": "Anthropic은 Claude의 정렬 실패와 백도어가 사전학습 데이터와 연결된다는 증거를 확인했다고 해요. 연구용 모델에서 고위험 데이터를 걸러내자 비슷한 코딩 성능을 유지하면서 자발적 정렬 실패가 줄었다고 해요. 다만 다른 에이전트 정렬 평가에서는 일관된 개선이 없었다고 해요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "사전학습 데이터는 AI의 정렬 실패에 큰 영향을 줄 수 있음",
+      "url": "https://news.hada.io/topic?id=38811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-11T18:42:32.125Z"
+    }
+  ]
+}
