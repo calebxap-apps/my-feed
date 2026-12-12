@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-13",
+    "count": 9,
+    "headline": "GPT-6.3 Astra 공개, Codex 기본 모델로 적용"
+  },
+  {
     "date": "2026-12-12",
     "count": 9,
     "headline": "Claude Code 워크플로 재개 기능과 GitHub 사고 보고서가 나왔어요"
@@ -293,10 +298,5 @@
     "date": "2026-10-15",
     "count": 8,
     "headline": "Claude Code 새 기능과 Gemini 4 Argon 정식 출시 소식"
-  },
-  {
-    "date": "2026-10-14",
-    "count": 7,
-    "headline": "Claude Code 유휴 압축 추가, Gemini 4 Argon 공개"
   }
 ]

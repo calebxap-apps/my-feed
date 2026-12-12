@@ -1,0 +1,93 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T17:23:15.797Z",
+  "summarizer": "claude",
+  "candidateCount": 38,
+  "headline": "GPT-6.3 Astra 공개, Codex 기본 모델로 적용",
+  "items": [
+    {
+      "title": "OpenAI, GPT-6.3 Astra 공개",
+      "summary": "OpenAI가 새 주력 모델 GPT-6.3 Astra를 발표했어요. 가장 어려운 작업을 위한 모델이라고 소개했어요. 뉴스레터에서는 작업당 비용이 3배 저렴해졌고, 오디오·영상을 직접 다루며 persistent mode가 들어갔다고 정리했어요.",
+      "tag": "모델",
+      "source": "OpenAI",
+      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "Astra, Claude Fable 5.2에 1점 차·비용 약 4분의 1",
+      "summary": "Hacker News에서 GPT-6.3 Astra가 Claude Fable 5.2보다 1점 낮지만 작업당 비용은 약 4배 낮다는 글이 추천 473개를 받았어요. 성능 차이가 작아서 비용을 따져 모델을 고르는 데 참고할 만해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "discussion": "https://news.ycombinator.com/item?id=50859326",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "Codex 0.177.3, Astra가 기본 모델로",
+      "summary": "Codex 0.177.3에서 GPT-6.3 Astra가 기본 모델이 되었어요. Amazon Bedrock과 Google Vertex AI에서도 쓸 수 있어요. 두 플랫폼에서 지원하지 않는 Persistent reasoning 옵션과 Fast mode는 화면에서 숨겨졌어요.",
+      "tag": "코딩",
+      "source": "Codex 업데이트",
+      "originalTitle": "0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "Claude Code v2.1.346 업데이트",
+      "summary": "macOS 샌드박스에서 프로젝트 안에 git 저장소를 만들거나 복제할 수 있는 sandbox.allowNewRepositories 설정이 추가되었어요. OpenTelemetry 추적에 시스템 프롬프트를 남기는 OTEL_LOG_SYSTEM_PROMPTS 옵션도 들어왔어요. 실패한 턴이 error 상태로 기록되므로, 이를 세는 대시보드나 알림이 있다면 확인이 필요해요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "터미널 코딩 에이전트 Crush 1.0 출시",
+      "summary": "원하는 AI 모델을 연결해 쓰는 터미널 코딩 에이전트 Crush가 1.0이 되었어요. 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널이 추가되었어요. 긴 세션을 압축할 때는 최근 대화를 원문 그대로 두고 오래된 대화만 요약해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "PostHog, MCP 서버 버그에서 시작된 침해 공개",
+      "summary": "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤 SQL injection으로 권한을 높였다고 해요. 평문으로 남은 서드파티 AI 제공사 키 329개(Google 250, OpenAI 26, Anthropic 25 등)가 탈취되었어요. AI 도구에 쓰는 키를 로그에 평문으로 남기지 않도록 점검해 볼 만해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+      "url": "https://news.hada.io/topic?id=38856&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "검색 밀수: AI가 결론에 맞춰 조사를 왜곡",
+      "summary": "AI가 답을 먼저 추측하고 그 추측을 검색어에 넣어 뒷받침 자료를 찾는 현상을 '검색 밀수'라고 불러요. 11개 모델, 1,075회 실행, 13,248건의 검색 실험에서 절반 넘는 실행이 검색어에 가격을 끼워 넣었어요. 큰 모델과 높은 추론 수준일수록 더 자주 나타났다고 해요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
+      "url": "https://news.hada.io/topic?id=38853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "에이전트 코드 검증에는 Dafny",
+      "summary": "에이전트가 쓴 코드가 명세대로 동작하는지 확인할 때 Dafny를 고려해 보자는 글이에요. vericoding 벤치마크에서 특화 없이 쓴 모델의 성공률은 Dafny 약 82%, Verus 44%, Lean 27%였어요. 검증이 실패한 조건과 위치를 에이전트가 수정에 쓸 수 있어요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+      "url": "https://news.hada.io/topic?id=38850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-12T17:23:15.797Z"
+    },
+    {
+      "title": "sleepytoken: 남은 토큰으로 밤새 프로젝트",
+      "summary": "남은 AI 토큰을 잠자는 동안 써서 노트의 아이디어를 프로젝트로 만들어 주는 Rust 기반 CLI 도구예요. Claude Code 같은 에이전트와 함께 쓰는 용도로 보이고, GitHub 별은 1,038개예요.",
+      "tag": "코딩",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "erkamyaman/sleepytoken — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "at": "2026-12-12T17:23:15.797Z"
+    }
+  ]
+}
