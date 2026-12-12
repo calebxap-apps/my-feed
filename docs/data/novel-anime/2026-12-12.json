@@ -2,11 +2,20 @@
   "channel": "novel-anime",
   "mode": "event",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T21:01:03.982Z",
+  "generatedAt": "2026-12-12T00:00:58.175Z",
   "summarizer": "claude",
-  "candidateCount": 1,
-  "headline": "윙페더 공식 유튜브에 2시간짜리 굴뚝 언덕 벽난로 영상이 올라왔어요.",
+  "candidateCount": 2,
+  "headline": "윙페더 사가 공식 채널이 굴뚝 언덕 영상을 공개했어요",
   "items": [
+    {
+      "title": "굴뚝 언덕의 불가에서 만나요",
+      "summary": "윙페더 사가 공식 유튜브 채널이 2026년 12월 11일 짧은 영상을 올렸어요. 제목은 \"Join us by the fire at Chimney Hill\"로, 굴뚝 언덕의 모닥불 곁으로 함께하자는 초대 문구예요. 영상의 구체적인 내용은 알려지지 않았어요.",
+      "tag": "영상",
+      "source": "윙페더 공식 유튜브",
+      "originalTitle": "Join us by the fire at Chimney Hill 🔥 #WingfeatherSaga",
+      "url": "https://www.youtube.com/shorts/Tg5VHsslFuI",
+      "at": "2026-12-12T00:00:58.175Z"
+    },
     {
       "title": "굴뚝 언덕 벽난로 2시간 영상",
       "summary": "윙페더 공식 유튜브에 'Chimney Hill Fireplace' 영상이 2026년 12월 11일 올라왔어요. 길이는 2시간이에요. 초록 골짜기(Green Hollows)의 굴뚝 언덕(Chimney Hill)에서 벽난로 불이 타닥타닥 타오르는 모습을 담았다고 해요. 포근한 겨울밤 분위기를 즐기도록 만든 영상이에요.",
