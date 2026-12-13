@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-14",
+    "count": 4,
+    "headline": "Chrome·Edge PWA 설치 API와 디자인 스킬 소식"
+  },
+  {
     "date": "2026-12-13",
     "count": 9,
     "headline": "GPT-6.3 Astra 공개, Codex 기본 모델로 적용"
@@ -293,10 +298,5 @@
     "date": "2026-10-16",
     "count": 7,
     "headline": "Claude Code·Codex 새 기능과 Meta 오픈 모델 소식"
-  },
-  {
-    "date": "2026-10-15",
-    "count": 8,
-    "headline": "Claude Code 새 기능과 Gemini 4 Argon 정식 출시 소식"
   }
 ]

@@ -1,0 +1,47 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T16:41:35.789Z",
+  "summarizer": "claude",
+  "candidateCount": 36,
+  "headline": "Chrome·Edge PWA 설치 API와 디자인 스킬 소식",
+  "items": [
+    {
+      "title": "No Slop UI: Claude Code·Codex용 UI 스킬",
+      "summary": "프로젝트나 에이전트를 바꿔도 반복해서 쓸 수 있는 UI 디자인 스킬 파일이 공개됐어요. 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능은 유지한 채 최소한만 바꿔 UI를 개선한다고 해요. 기존 화면 수정뿐 아니라 UI 초안을 설계할 때도 쓸 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+      "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-13T16:41:35.789Z"
+    },
+    {
+      "title": "Chrome·Edge, HTML 한 줄로 PWA 설치",
+      "summary": "Chrome과 Edge 158부터 Web Install API를 기본으로 지원해요. HTML에 한 줄만 넣으면 브라우저가 설치 버튼을 보여 주고, navigator.install()로 직접 화면을 만들 수도 있어요. 다른 출처의 웹 앱도 설치할 수 있고, 지원 환경은 Windows, macOS, Linux, ChromeOS예요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Chrome과 Edge, HTML ` ` 태그로 PWA 설치 지원",
+      "url": "https://news.hada.io/topic?id=38900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-13T16:41:35.789Z"
+    },
+    {
+      "title": "OpenAI 11월 매출 성장 3%로 둔화",
+      "summary": "WSJ가 입수한 내부 자료에 따르면 OpenAI의 11월 매출은 전월 대비 3% 늘었어요. GitHub, Jane Street, OpenRouter 3개사의 GPT-6.2 Astra 지출은 전작 출시 초기보다 95% 줄었다고 해요. Google의 Gemini 4 Neon 출시 이후 대형 고객이 모델 공급업체를 쉽게 바꾼다는 점이 드러났어요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
+      "url": "https://news.hada.io/topic?id=38902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-13T16:41:35.789Z"
+    },
+    {
+      "title": "Open Factory Spec: 소프트웨어 공장 명세",
+      "summary": "Warp가 코딩 에이전트로 소프트웨어를 만드는 '소프트웨어 공장'을 선언 방식으로 정의하는 오픈 명세를 공개했어요. GitHub에서 별 1,204개를 받았어요. 에이전트 작업 방식을 정리하는 참고 자료로 볼 만해요.",
+      "tag": "읽을거리",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "warpdotdev/open-factory-spec — Open Factory Spec is an open, declarative specification for building software factories.",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "at": "2026-12-13T16:41:35.789Z"
+    }
+  ]
+}
