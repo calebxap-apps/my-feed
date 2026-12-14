@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-15",
+    "count": 6,
+    "headline": "DeepSeek 새 모델 공개, Antigravity CLI 로그 버그 확인"
+  },
+  {
     "date": "2026-12-14",
     "count": 4,
     "headline": "Chrome·Edge PWA 설치 API와 디자인 스킬 소식"
@@ -293,10 +298,5 @@
     "date": "2026-10-17",
     "count": 8,
     "headline": "Claude Code 새 설정, Cursor 클라우드 에이전트, 코드 리뷰 사례"
-  },
-  {
-    "date": "2026-10-16",
-    "count": 7,
-    "headline": "Claude Code·Codex 새 기능과 Meta 오픈 모델 소식"
   }
 ]

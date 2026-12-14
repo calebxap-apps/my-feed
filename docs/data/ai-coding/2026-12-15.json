@@ -1,0 +1,65 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T18:00:28.440Z",
+  "summarizer": "claude",
+  "candidateCount": 32,
+  "headline": "DeepSeek 새 모델 공개, Antigravity CLI 로그 버그 확인",
+  "items": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 공개",
+      "summary": "DeepSeek이 컴퓨터 조작 능력을 강화하고 도구를 병렬로 호출하는 V4.1-Flash-1214를 웹, 앱, API에 적용했어요. 자체 평가에서 Terminal Bench 4.1 61.1점, OSWorld V2.1 83.3점, THU-ResearchMath 65.7점을 기록했다고 해요. 도구 응답을 기다리는 횟수가 줄어 긴 작업 시간이 짧아진다고 해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "DeepSeek-V4.1-Flash-1214 - 자율 컴퓨터 조작 능력 강화, 도구 병렬 호출로 작업 시간 단축",
+      "url": "https://news.hada.io/topic?id=38984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-14T18:00:28.440Z"
+    },
+    {
+      "title": "스킬 규칙을 어기는 Opus·Sonnet",
+      "summary": "Hatamoto 개발 과정에서 Opus와 Sonnet이 스킬에 적힌 절차를 어겨 도구 호출이 차단된 일이 7주간 3,787건이었다고 해요. Codex 벤치마크에서는 Superpowers 스킬을 적용하자 Sol과 Terra의 해결률이 떨어졌고, 가장 낮은 Luna만 27.4%에서 34.5%로 올랐어요. 스킬로 절차를 지시하기보다 테스트·리뷰 결과를 스크립트로 검사하는 쪽을 권한다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+      "url": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-14T18:00:28.440Z"
+    },
+    {
+      "title": "Antigravity CLI, 로그 287GB 기록 버그",
+      "summary": "Google Antigravity CLI가 백그라운드 명령의 출력이 갱신될 때마다 로그 파일을 지우고 전체를 다시 써서, 25MB짜리 로그에 약 3시간 30분 동안 287GB가 기록됐어요. 총 쓰기량이 실행 시간의 제곱에 비례하고, Linux·macOS·Windows에서 재현됐어요. 최초 신고 후 약 한 달이 지난 CLI 1.5.30에서도 같은 현상이 확인돼, SSD 수명에 영향을 줄 수 있다고 해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
+      "url": "https://news.hada.io/topic?id=38985&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-14T18:00:28.440Z"
+    },
+    {
+      "title": "필요한 규칙만 넣는 개인 하네스 공개",
+      "summary": "personal-harness-kit는 규칙 하나를 파일 하나(atom)로 두고, 말을 걸 때마다 프롬프트에 맞는 atom을 점수순으로 최대 3개만 먼저 건네는 도구예요. 규칙 파일이 5만 자를 넘자 주입 상한(6천 자)에 잘려 뒤쪽 89%가 전달되지 않던 문제에서 출발했다고 해요. 규칙이 긴 프로젝트에서 AI 에이전트가 규칙을 놓칠 때 참고할 만해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+      "url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-14T18:00:28.440Z"
+    },
+    {
+      "title": "만들기 전에 시안을 고르는 디자인 스킬",
+      "summary": "showpiece는 AI 코딩 에이전트로 만든 웹사이트가 서로 비슷해지는 문제를 줄이려고 만든 디자인 스킬이에요. 구현 전에 실제 운영 중인 사이트 6~8곳을 조사하고 시안을 먼저 받아 고르는 방식이라고 해요. 이미 만든 코드를 여러 번 엎지 않고 디자인을 정할 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: showpiece - 만들기 전에 고르는, AI 프로덕션급 디자인 스킬",
+      "url": "https://news.hada.io/topic?id=38983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-14T18:00:28.440Z"
+    },
+    {
+      "title": "GPT-6.3 Astra의 영상·3D 제작 능력",
+      "summary": "Simon Willison이 OpenAI의 GPT-6.3 Astra가 2D·3D 애니메이션과 모델링에 뛰어나다고 소개했어요. 출시된 지 약 48시간이 지났고, 본인이 해 본 실험과 결과가 나온 과정을 정리했다고 해요.",
+      "tag": "모델",
+      "source": "Simon Willison",
+      "originalTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "at": "2026-12-14T18:00:28.440Z"
+    }
+  ]
+}
