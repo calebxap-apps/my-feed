@@ -1,0 +1,84 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T03:01:26.234Z",
+  "summarizer": "claude",
+  "candidateCount": 54,
+  "headline": "Claude Code에 MCP 이벤트 구독 추가, DeepSeek 코딩 성능 화제",
+  "items": [
+    {
+      "title": "Claude Code v2.1.349 업데이트",
+      "summary": "MCP 서버의 이벤트를 구독하는 기능이 Pro, Max, Ultra 요금제에서 옵트인 베타로 추가됐어요. Claude API 문서를 검색해 주는 내장 플러그인 Claude Platform과, 웹 검색에 쓸 모델을 고르는 CLAUDE_CODE_WEB_SEARCH_MODEL 설정도 생겼어요. 도구 호출 중 MCP 서버나 커넥터가 인증을 요구하면 로그인 안내가 뜨고, 10,000자가 넘는 Bash 명령이 잘못 차단되던 문제도 고쳤어요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash, 코딩 벤치마크 공동 4위",
+      "summary": "Requesty가 Go 백엔드 작업 129건으로 36개 모델을 평가했고, DeepSeek V4.1 Flash 1214가 113건(87.6%)을 해결해 Claude Sonnet 5.5, GPT-6 Astra와 같은 성적을 냈어요. 해결한 작업당 비용은 0.13달러로 Sonnet 5.5의 0.59달러, GPT-6 Astra의 2.40달러보다 낮아요. 이전 버전 1017보다 해결률이 약 15%p 올랐다고 해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위",
+      "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "풀 리퀘스트 없이 협업하는 Zed Delta 팀",
+      "summary": "Zed의 AI 코딩 협업 도구 Delta 팀은 수개월째 풀 리퀘스트 없이 일하고 있어요. 동료와 변경 사항을 논의하는 단계와, 자동 검사 통과 후 병합하는 단계만 남겼다고 해요. 에이전트와 작업하던 대화 스레드에서 동료를 @멘션하면 리뷰가 시작되고, 리뷰어는 에이전트에게 구현 이유와 검토한 대안을 직접 물을 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "풀 리퀘스트를 없애고 장점만 남기기",
+      "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "Rust 터미널 AI 코딩 에이전트 (서브에이전트 지원)",
+      "summary": "Rust로 만든 터미널 AI 코딩 에이전트가 GeekNews에 공개됐어요. 서브에이전트와 브라우저 제어를 지원하고, 서로 다른 모델을 섞어 쓸 수 있다고 해요. DeepSeek 같은 OpenAI 호환 API도 연결돼, 메인 도구의 보조용으로 쓰기에 알맞아요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "evals로 GitHub Copilot 더 잘 쓰기",
+      "summary": "GitHub 블로그가 evals를 이용해 Copilot을 더 효과적으로 쓰는 방법을 단계별로 안내했어요. 매일 쓰는 스킬을 만들고 개선하는 과정을 다룬다고 해요.",
+      "tag": "코딩",
+      "source": "GitHub 블로그",
+      "originalTitle": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "남이 보낸 Claude 장문 결과물이 부담스럽다",
+      "summary": "Claude로 생성한 장문의 글을 그대로 보내는 일이 늘어 부담이 크다는 글이 Hacker News에서 추천 1,032개를 받았어요. 프롬프트 한두 문장으로 전문가가 되는 것은 아니고, 스스로 이해하지 못하는 결과물은 대화에 들고 오지 말아야 한다는 주장이에요. AI 결과물을 공유할 때의 예절을 돌아보게 하는 글이에요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "discussion": "https://news.ycombinator.com/item?id=50927814",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "현장 배치 엔지니어(FDE) 채용 400% 증가",
+      "summary": "고객과 직접 일하며 설계부터 배포까지 맡는 현장 배치 엔지니어(FDE) 채용 공고가 1년간 400% 늘어 약 1,500개가 됐어요. AI 코딩 도구로 고객과 대화하는 중에도 프로토타입을 만들 수 있어서, 무엇을 만들고 만들지 않을지 판단하는 능력이 더 중요해졌다고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+      "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-17T03:01:26.234Z"
+    },
+    {
+      "title": "GeminiDock: Gemini.app을 서브에이전트로",
+      "summary": "macOS의 Gemini.app을 팝업 없이 백그라운드 CLI와 MCP 서브에이전트로 바꿔 주는 오픈소스예요. Antigravity, Codex, Claude Code, Cursor에서 바로 호출할 수 있다고 해요. GitHub 별은 849개예요.",
+      "tag": "코딩",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "at": "2026-12-17T03:01:26.234Z"
+    }
+  ]
+}

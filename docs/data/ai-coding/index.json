@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-17",
+    "count": 8,
+    "headline": "Claude Code에 MCP 이벤트 구독 추가, DeepSeek 코딩 성능 화제"
+  },
+  {
     "date": "2026-12-16",
     "count": 9,
     "headline": "Skydive 공개, Claude Code·Go 정책 등 코딩 소식"
@@ -293,10 +298,5 @@
     "date": "2026-10-19",
     "count": 8,
     "headline": "T3 Code 등장, 서브에이전트 보고 불일치와 AI 작업 방식 글이 화제"
-  },
-  {
-    "date": "2026-10-18",
-    "count": 8,
-    "headline": "DeepSeek v4.1 Flash 공개, OpenCode 자격 증명 유출"
   }
 ]
