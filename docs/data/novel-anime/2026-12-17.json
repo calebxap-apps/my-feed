@@ -1,0 +1,21 @@
+{
+  "channel": "novel-anime",
+  "mode": "event",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T00:01:14.789Z",
+  "summarizer": "claude",
+  "candidateCount": 1,
+  "headline": "윙페더 사가 공식 유튜브에 'Dog Fellers' 영상이 올라왔어요",
+  "items": [
+    {
+      "title": "Dog Fellers | 윙페더 사가 영상",
+      "summary": "윙페더 공식 유튜브에 2026년 12월 16일 'Dog Fellers'라는 제목의 영상이 올라왔어요. 영상에서는 개 한 마리가 쓰러지고, 칼비오 설리(Calvio Sulli)가 자신과 동생 토르(Thor)를 '개 사나이(Dog Fellers)'라고 소개해요. 이 근처에 개 사나이가 있다는 이야기를 듣고 찾아온 상황으로 보여요. 다른 인물이 자신도 개 사나이라고 답하는 장면이 담겨 있어요.",
+      "tag": "영상",
+      "source": "윙페더 공식 유튜브",
+      "originalTitle": "Dog Fellers 🐾 | The Wingfeather Saga",
+      "url": "https://www.youtube.com/shorts/jg8F8CDwSVU",
+      "translation": "개 한 마리가 쓰러졌다. 이 근처에 개 사나이가 있다고 들었지. 나는 칼비오 설리(Calvio Sulli)야. 이쪽은 내 동생 토르(Thor). 우리도 개 사나이들이야.\n\n음, 나도 그래.\n\n우와.",
+      "at": "2026-12-17T00:01:14.789Z"
+    }
+  ]
+}
