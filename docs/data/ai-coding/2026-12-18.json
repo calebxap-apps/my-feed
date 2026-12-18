@@ -1,0 +1,74 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:01:45.636Z",
+  "summarizer": "claude",
+  "candidateCount": 35,
+  "headline": "Claude Code·Codex 새 기능과 Mistral 5 모델이 나왔어요",
+  "items": [
+    {
+      "title": "Claude Code v2.1.352 업데이트",
+      "summary": "/code-review --stack 으로 여러 브랜치가 쌓인 작업을 한 번에 리뷰할 수 있게 됐어요. --comment 를 쓰면 각 결과가 해당 브랜치의 풀 리퀘스트에 달려요. /diff 에 세션 저장소별 탭이 생겼고, Opus 5.5와 최신 Fable 모델에서 Google Cloud용 빠른 모드(/fast)도 지원해요. MCP 도구의 매개변수 하나에 허용·거부 규칙을 거는 설정도 추가됐어요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "at": "2026-12-18T03:01:45.636Z"
+    },
+    {
+      "title": "Codex 0.179.0 업데이트",
+      "summary": "Ctrl+X 다음 o 를 누르면 양쪽 사이드바를 숨기고 대화에만 집중할 수 있어요. 대화 기록을 Vim 방식 이동키로 복사할 수 있고, 클라우드 작업을 에이전트 개요에 고정할 수 있어요. 샌드박스 제한 없이 명령을 다시 실행할 때는 별도 승인을 받도록 바뀌었어요.",
+      "tag": "코딩",
+      "source": "Codex 업데이트",
+      "originalTitle": "0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "at": "2026-12-18T03:01:45.636Z"
+    },
+    {
+      "title": "Mistral 5 Nano·Flash 프리뷰 공개",
+      "summary": "Mistral이 NVIDIA와 함께 만든 오픈 웨이트 모델 두 종을 프리뷰로 공개했어요. 둘 다 100만 토큰 컨텍스트와 한국어 포함 49개 언어를 지원해요. Nano는 H100 또는 H200 한 장에서 실행할 수 있어요. Flash는 Mistral 자체 PR 200건 기반 코딩 과제에서 77%를 풀었고, Mistral Large 4는 60%였어요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-18T03:01:45.636Z"
+    },
+    {
+      "title": "Google, Gemini 약관 의심으로 GCP 프로젝트 정지",
+      "summary": "Google이 위반 내용을 밝히지 않은 채 한 업체의 GCP 프로젝트 전체를 정지했어요. 데이터베이스, 로그인, 비밀 키까지 막혀 음성 에이전트 서비스가 약 6시간 동안 멈췄다고 해요. 해당 업체는 Azure로 전환하고 Firestore 에뮬레이터를 운영에 투입해 72분 만에 전화 서비스를 복구했어요. 한 클라우드에 모든 것을 두는 위험을 보여주는 경험담이에요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+      "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-18T03:01:45.636Z"
+    },
+    {
+      "title": "GPT-6.3 Astra로 파쇄 문서 복원",
+      "summary": "FBI가 수거한 파쇄 문서 스캔본 109쪽을 GPT-6.3 Astra와 여러 에이전트로 재조립해 조각의 89.7%를 배치했어요. 기존 소프트웨어는 24.7%였어요. 조각 분리, 앞뒷면 짝 찾기, 작업 분담을 에이전트에 나눈 방식이라 에이전트 활용 사례로 참고할 만해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "엡스타인 파일 속 파쇄 문서 복원하기",
+      "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-18T03:01:45.636Z"
+    },
+    {
+      "title": "GitHub Copilot Fusion의 모델 선택 방식",
+      "summary": "GitHub Copilot Day의 질문 답변 모음이에요. Copilot Fusion이 모델을 고르는 방식, 코드 리뷰 세부 조정, 자동화 구성, AI 비용을 예측 가능하게 관리하는 방법을 다룬다고 해요.",
+      "tag": "코딩",
+      "source": "GitHub 블로그",
+      "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "at": "2026-12-18T03:01:45.636Z"
+    },
+    {
+      "title": "1Password 자동 완성 정보 유출 취약점",
+      "summary": "1Password 브라우저 확장에서 보관함이 열려 있으면 웹페이지가 추천 메뉴 높이 변화로 이름, 이메일, 카드 번호 앞뒤 4자리를 추론할 수 있었어요. 카드 번호와 이름 노출은 수정됐지만, 8.12.50.20 버전에서도 기본 설정에서는 이메일 주소 노출이 남아 있다고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
+      "url": "https://news.hada.io/topic?id=39194&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-18T03:01:45.636Z"
+    }
+  ]
+}
