@@ -1,0 +1,93 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T03:01:16.795Z",
+  "summarizer": "claude",
+  "candidateCount": 56,
+  "headline": "Claude Code 새 기능과 Mistral 5 Nano 소식이 올라왔어요",
+  "items": [
+    {
+      "title": "Claude Code v2.1.353 업데이트",
+      "summary": "MCP 서버가 제공하는 스킬이 정식 기능이 됐어요. `claude -p --output-format json`에 `earlier_results`가 추가돼, 백그라운드 작업이 새 턴을 시작할 때 앞선 턴의 답을 받을 수 있어요. 막힌 사이트나 명령을 거부하고 다음 프롬프트로 넘어가는 `ctrl+x d` 단축키도 생겼어요.",
+      "tag": "코딩",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "Mistral 5 Nano와 Flash 공개",
+      "summary": "Mistral이 5 Nano와 Flash 모델을 내놨고, Hacker News에서 추천 1,646개를 받았어요. 내용이 적혀 있지 않아 성능과 가격은 확인하지 못했어요. 원문에서 확인해 보세요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "discussion": "https://news.ycombinator.com/item?id=50940325",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "RTX 3090 한 장으로 Mistral 5 Nano 95B 구동",
+      "summary": "chonk.cpp는 llama.cpp를 고쳐서, 49.72GiB 모델의 전문가 가중치 44.6GiB를 시스템 RAM에 두고 GPU에는 필요한 전문가만 캐싱해요. RTX 3090 한 장에서 초당 107.92토큰을 기록했다고 해요. 이 수치는 반복 텍스트 4,096토큰을 입력하고 128토큰을 생성한 테스트 기준이에요. 개인 PC로 큰 모델을 돌려 보려는 분께 참고가 돼요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
+      "url": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "AI 벤치마크 점수만으로 모델을 믿을 수 있을까",
+      "summary": "Eugene Yan은 AI에 일을 맡길 때 매번 성공하는 과제가 얼마나 되는지, 결과를 고치는 데 사람 시간이 얼마나 드는지 평가하자고 제안했어요. ThinkingBox에서 1회 평균 성공률은 GPT-5.4가 65%로 GPT-6 Astra의 58%보다 높았어요. 하지만 20회 모두 성공한 과제는 각각 128개와 231개여서 순위가 뒤집혔어요. 모델을 고를 때 평균 점수보다 안정성을 봐야 한다는 점을 알려 줘요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
+      "url": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "미첼 하시모토가 AI 코드를 읽는 기준",
+      "summary": "Ghostty 개발자 Mitchell Hashimoto는 AI가 쓴 코드를 얼마나 읽을지가 요구사항의 명확함과 결과를 독립적으로 검증할 수 있는지에 달려 있다고 말했어요. 다른 구현과 동작을 대조할 수 있는 Swift 바인딩은 거의 읽지 않아요. 여러 제품의 기반인 libghostty는 모든 변경을 검토하고, 거의 매번 논리적 문제를 찾는다고 해요. 어디에 직접 개입할지 정하는 데 참고가 돼요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
+      "url": "https://news.hada.io/topic?id=39274&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "Claude에서 네이버 메일·캘린더 쓰는 MCP",
+      "summary": "naver-mcp는 Claude에서 네이버 메일을 찾아 읽고, 캘린더 일정을 조회·등록할 수 있게 해 주는 MCP 서버예요. Claude 데스크톱에서는 .mcpb 설치 파일을 더블클릭하고 네이버 아이디와 애플리케이션 비밀번호를 넣으면 돼요. 네이버가 공식으로 여는 IMAP, SMTP, CalDAV만 쓰고, 메일 발송과 일정 삭제는 기본으로 꺼져 있다고 해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
+      "url": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "Microsoft AI 에이전트 플랫폼의 샌드박스 구조",
+      "summary": "Microsoft는 AI 에이전트용 샌드박스를 하루 100만 개 넘게 실행한다고 해요. 에이전트가 잘못된 지시를 따라도 권한이나 평가 기준을 스스로 바꾸지 못하게, 통제 장치를 에이전트 밖에 둔다고 해요. 에이전트에 권한을 줄 때의 설계 방향으로 참고할 만해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "하루 100만 개가 넘는 샌드박스를 실행하는 Microsoft AI 에이전트 플랫폼의 내부 구조",
+      "url": "https://news.hada.io/topic?id=39270&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "CockroachDB, 새 버전 소스 비공개 전환",
+      "summary": "Cockroach Labs가 CockroachDB와 Pebble 개발을 비공개 저장소로 옮기고, 새 버전의 소스 공개를 중단해요. AI가 공개 코드의 취약점을 찾아 악용하는 속도가 보안 패치 속도를 앞지를 수 있다고 판단했다고 해요. 기존 공개 저장소는 볼 수 있지만 더 이상 업데이트되지 않아요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
+      "url": "https://news.hada.io/topic?id=39281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-19T03:01:16.795Z"
+    },
+    {
+      "title": "Qodo, GPT-5.6으로 코드 리뷰 1.5배 빨라져",
+      "summary": "Qodo는 GPT-5.6이 GPT-5.5보다 코드 리뷰가 빠르고 토큰 사용이 줄었다고 밝혔어요. 제목 기준으로 리뷰 속도는 1.5배 빨라지고 토큰은 50% 적게 쓴다고 해요. GPT-6에서는 사용자가 실제로 반영하는 버그 지적 비율이 20% 올랐다고 해요.",
+      "tag": "모델",
+      "source": "OpenAI",
+      "originalTitle": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "at": "2026-12-19T03:01:16.795Z"
+    }
+  ]
+}
