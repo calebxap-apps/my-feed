@@ -1,0 +1,87 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T03:01:20.960Z",
+  "summarizer": "claude",
+  "candidateCount": 33,
+  "headline": "Claude 가격 대비 성능 논쟁과 Opus 5.5 생물 코드 거부 이슈",
+  "items": [
+    {
+      "title": "Claude API 요금, 작업당 비용으로 비교해야",
+      "summary": "Artificial Analysis의 Intelligence Index를 근거로, Claude Fable 5.2를 뺀 모든 Claude 모델에는 비용이 더 낮으면서 점수가 높은 경쟁 모델이 있다는 글이에요. 토큰 단가가 같아도 Claude는 같은 작업에 토큰을 더 많이 쓰기 때문에 작업당 비용으로 비교해야 한다고 해요. Fable 5.2는 GPT-6.3 Astra보다 지수가 0.74점 높지만 작업당 비용은 4.3배라고 합니다. Hacker News에서도 추천 484개를 받았어요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Claude API 요금을 내지 마세요",
+      "url": "https://news.hada.io/topic?id=39332&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "Opus 5.5가 생물학 관련 코드를 거부한다는 제보",
+      "summary": "생의학 연구자가 Opus 5.5가 생물학과 관련된 코드 작업을 거부한다고 올린 글이에요. 이 연구자는 혈액 세포를 분석하는 딥러닝 모델을 학습시키는 일을 하며, 그동안 OpenAI와 OpenCode로 코드를 작성해 왔다고 해요. 해당 분야의 코드를 맡기려는 경우 참고할 만하고, 추천 1156개로 화제가 됐어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "discussion": "https://news.ycombinator.com/item?id=50968353",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "OpenAI·Google·Thinking Machines의 실시간 대화 모델",
+      "summary": "OpenAI, Google, Thinking Machines가 사흘 사이에 실시간으로 상호작용하는 모델 3종을 공개했다고 해요. 음성이나 대화형 기능이 있는 앱을 만든다면 살펴볼 만한 소식이에요.",
+      "tag": "모델",
+      "source": "Latent Space",
+      "originalTitle": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "Anthropic만 제외하는 MIT+NO CLAUDE 라이선스",
+      "summary": "MIT 방식의 느슨한 조건을 따르되 Anthropic, PBC만 제외하는 MITNC-1.0 라이선스가 공개됐어요. GitHub 저장소는 별 2446개를 받았고, Hacker News에서도 추천 1720개로 화제였어요. Claude로 코드를 작성하거나 학습에 쓰는 경우 이 라이선스가 붙은 코드를 만날 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "discussion": "https://news.ycombinator.com/item?id=50966598",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "Anthropic의 사전 학습 연구 제한과 오픈 모델",
+      "summary": "Anthropic이 사전 학습 연구를 제한한 일을 계기로, 오픈 모델을 개선하려면 어떻게 도울 수 있는지 묻는 글이에요. Hacker News에서 추천 402개를 받았어요. 같은 일을 다룬 Dump Claude 캠페인 글에 따르면, 차기 Opus는 대규모 언어 모델 사전 학습 작업을 차단할 예정이라고 해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "discussion": "https://news.ycombinator.com/item?id=50960937",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "GitLab.com, 양자 내성 SSH 키 지원",
+      "summary": "GitLab.com이 양자 컴퓨터에도 견디도록 설계된 SSH 키를 지원하기 시작했어요. GitLab으로 코드를 올리는 개발자라면 접속 키를 새로 만들어 쓸 수 있어요.",
+      "tag": "코딩",
+      "source": "Hacker News",
+      "originalTitle": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "discussion": "https://news.ycombinator.com/item?id=50961089",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "1Password, 가짜 면접 코딩 과제로 침해당해",
+      "summary": "1Password 개발자가 가짜 채용 담당자에게 받은 악성 코딩 과제를 개인 컴퓨터에서 실행했고, 이후 고객 데이터와 비공개 소스 코드가 유출됐다고 해요. 배포용 태그는 검토 없이 만들 수 있었고, 악성 코드는 24분간 실행됐어요. 암호화된 비밀번호 금고에는 접근하지 못했다고 해요. 낯선 사람이 준 코드를 실행하기 전에 조심해야 한다는 사례예요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
+      "url": "https://news.hada.io/topic?id=39325&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-20T03:01:20.960Z"
+    },
+    {
+      "title": "AI 에이전트용 3D 모델링 도구 bob",
+      "summary": "AI 에이전트가 3D 모델링, 조명, 경로 추적을 할 수 있게 해 주는 Python 도구예요. 의존성 없이 1.08MB 파일 하나로 되어 있고, GitHub 별은 1324개예요.",
+      "tag": "코딩",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "Bndrwe/bob — 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "at": "2026-12-20T03:01:20.960Z"
+    }
+  ]
+}
