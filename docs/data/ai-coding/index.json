@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-21",
+    "count": 5,
+    "headline": "코딩 에이전트 운용 패턴과 토큰 절감 도구 소식이에요"
+  },
+  {
     "date": "2026-12-20",
     "count": 8,
     "headline": "Claude 가격 대비 성능 논쟁과 Opus 5.5 생물 코드 거부 이슈"
@@ -293,10 +298,5 @@
     "date": "2026-10-23",
     "count": 7,
     "headline": "Claude Code 보안 수정과 PHP 취약점 소식"
-  },
-  {
-    "date": "2026-10-22",
-    "count": 10,
-    "headline": "Claude Code 새 기능과 Codex의 Google Cloud 도입 소식"
   }
 ]
