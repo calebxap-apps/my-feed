@@ -1,0 +1,92 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:01:16.588Z",
+  "summarizer": "claude",
+  "candidateCount": 57,
+  "headline": "Claude 5.6 출시, 스마트폰용 Antigravity 앱도 나왔어요",
+  "items": [
+    {
+      "title": "Claude Opus 5.6·Sonnet 5.6 출시",
+      "summary": "Claude Code v2.1.354에서 두 모델이 대부분의 요금제와 제공처의 기본 모델이 됐어요. 둘 다 컨텍스트는 1M이고, 100만 토큰당 가격은 Opus $4/$20, Sonnet $2/$10이에요. 생각하는 강도(effort)는 medium에서 시작하니, 5.5에서 저장한 값을 쓰려면 /effort로 다시 설정해야 해요.",
+      "tag": "모델",
+      "source": "Claude Code 업데이트",
+      "originalTitle": "v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "Google Antigravity 모바일 앱 출시",
+      "summary": "Android와 iOS에서 코딩 작업을 맡기고 코드 변경 내역과 테스트 결과를 볼 수 있어요. 원격 에이전트는 노트북을 닫아도 작업을 이어가요. 판단이 필요하거나 작업이 끝나면 푸시 알림이 와요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
+      "url": "https://news.hada.io/topic?id=39456&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "Opus 5.6, 토크나이저 작성 중 응답 중단",
+      "summary": "토크나이저를 만들어 달라는 요청에 Claude가 안전 분류기 때문에 응답이 막혔다고 설명한 사례가 Hacker News에 올라왔어요. 거의 같은 다른 요청에는 구현과 테스트까지 해줬어요. 정상적인 코딩 요청도 잘못 차단될 수 있다는 점을 알아두면 좋아요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
+      "url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "코딩 에이전트 작업 기록 공개 제안",
+      "summary": "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구에 모델 사용을 제한하겠다고 발표했어요. 이에 구독을 해지하기보다 작업 기록을 공개해 오픈 모델 개발을 돕자는 글이 화제예요. Claude Code와 Codex 기록이 대상이에요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Claude 구독을 끊는 대신 코딩 에이전트의 작업 기록을 공개하자",
+      "url": "https://news.hada.io/topic?id=39460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "GitHub 직원들이 매일 쓰는 Copilot 스킬",
+      "summary": "GitHub 직원 5명이 일하는 방식과 자동화하는 작업을 공유했어요. 나만의 스킬(반복 작업용 지시 묶음)을 만드는 방법도 다뤄요.",
+      "tag": "코딩",
+      "source": "GitHub 블로그",
+      "originalTitle": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "artifact-renderer: JSON으로 문서 만들기",
+      "summary": "AI가 HTML 대신 JSON 명세만 쓰면 19개 부품이 화면을 그려주는 로컬 도구예요. 디자인이 일관되게 유지돼요. 클라우드에 묶이지 않고 로컬 LLM에서도 쓰려고 만들었다고 해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: artifact-renderer - AI에게 HTML 대신 JSON 스펙을 쓰게 하는 로컬 아티팩트 렌더러",
+      "url": "https://news.hada.io/topic?id=39463&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "Cloudflare, 의사결정 모델 Clef-2 공개",
+      "summary": "선택지별 확률과 신뢰도를 돌려주는 모델로, 가중치와 추론 코드가 공개됐어요. 에이전트의 도구 호출 판단이나 모델 라우팅에 쓸 수 있어요. 보안 사고 대응 평가의 행동 일치율은 62.9%에서 71.7%로 올랐어요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
+      "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "오래된 안정 버전 유지가 어려워진다는 전망",
+      "summary": "발견되는 취약점은 늘지만 구버전에 수정 사항을 옮길 인력은 그만큼 늘지 않는다는 분석이에요. 보안 패치를 받으려면 최신 버전 가까이로 계속 업그레이드해야 할 수 있어요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "보안 패치만 받으며 ‘안정 버전’을 오래 쓰는 시대가 저물까?",
+      "url": "https://news.hada.io/topic?id=39465&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-22T03:01:16.588Z"
+    },
+    {
+      "title": "LFM3, 노트북·휴대폰에서 최대 4.5배 빠르게",
+      "summary": "Hugging Face에 DFlash2 드래프터(답을 미리 추측하는 보조 모델)로 LFM3 속도를 높이는 방법이 공개됐어요. 노트북과 휴대폰에서 최대 4.5배 빨라진다고 해요.",
+      "tag": "모델",
+      "source": "Hugging Face",
+      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "at": "2026-12-22T03:01:16.588Z"
+    }
+  ]
+}
