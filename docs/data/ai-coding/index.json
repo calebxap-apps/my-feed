@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-23",
+    "count": 10,
+    "headline": "Codex 새 버전과 Claude 5.6 출시, 안전 제한에는 반발이 나와요"
+  },
+  {
     "date": "2026-12-22",
     "count": 9,
     "headline": "Claude 5.6 출시, 스마트폰용 Antigravity 앱도 나왔어요"
@@ -293,10 +298,5 @@
     "date": "2026-10-25",
     "count": 6,
     "headline": "Kimi 3.1 Pro 공개, AI 코드 이해 확인 도구 등장"
-  },
-  {
-    "date": "2026-10-24",
-    "count": 7,
-    "headline": "Claude Code·Codex 새 기능과 Kimi K3.1 Pro 공개"
   }
 ]

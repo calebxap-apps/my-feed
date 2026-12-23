@@ -1,0 +1,105 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T03:01:41.295Z",
+  "summarizer": "claude",
+  "candidateCount": 44,
+  "headline": "Codex 새 버전과 Claude 5.6 출시, 안전 제한에는 반발이 나와요",
+  "items": [
+    {
+      "title": "Codex 0.180.0: 실행 옵션과 자동 승인 검토 확대",
+      "summary": "codex exec와 codex review에서 --effort로 추론 강도를 정할 수 있고, 오래 걸리는 MCP 작업의 진행 상황도 실시간으로 볼 수 있게 됐어요. 조건에 맞는 workspace-write 세션은 자동 승인 검토가 기본값이 됐으니, 직접 승인해 왔다면 설정을 확인해 보세요.",
+      "tag": "코딩",
+      "source": "Codex 업데이트",
+      "originalTitle": "0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "Claude Opus 5.6·Sonnet 5.6 공개",
+      "summary": "Latent Space는 Opus 5.6이 지능과 비용 효율에서 앞서며, 지능 대비 비용이 10배 낮아졌다고 전했어요. 한편 Anthropic이 넣은 사전학습 관련 안전 제한에는 개발자들의 반발이 있다고 해요.",
+      "tag": "모델",
+      "source": "Latent Space",
+      "originalTitle": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "Claude, 내 사이트 XSS 점검도 중단했다는 글",
+      "summary": "자기 웹사이트의 XSS(악성 스크립트 삽입) 취약점 점검을 'Defense Access' 없이는 끝내주지 않는다는 글이 Hacker News에서 추천 1686개를 받았어요. 앱의 보안 점검을 Claude에게 맡긴다면 중간에 막힐 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "discussion": "https://news.ycombinator.com/item?id=51002442",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "Claude Code에서 어디로 옮겼는지 묻는 글",
+      "summary": "최근 안전 제한이 바뀐 뒤로 보안 코드를 맡기기 어렵다며, 대체 도구와 요금 방식을 묻는 글이 추천 1282개를 받았어요. 구독을 해지하겠다는 글도 함께 화제였어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "discussion": "https://news.ycombinator.com/item?id=51002896",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "Claude Opus 5.6, 데이터 보관이 기본값",
+      "summary": "Claude Opus 5.6은 기본적으로 데이터 보관이 필요하다는 소식이 Hacker News에서 추천 629개를 받았어요. 민감한 코드나 개인정보를 다룬다면 사용 조건을 확인해 보세요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "discussion": "https://news.ycombinator.com/item?id=51009951",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "Kimi K3.2 Flash 등장",
+      "summary": "Kimi K3.2 Flash가 Hacker News에서 추천 894개를 받으며 관심을 모았어요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "discussion": "https://news.ycombinator.com/item?id=51000756",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "LLM이 쓴 보안 제보에 지친 오픈소스",
+      "summary": "hyper 유지보수자에 따르면 연간 10건이 안 되던 보안 제보가 올해 12월 집계 시점까지 86건으로 늘었어요. 이 중 56건은 잘못된 제보였어서, AI가 찾은 문제는 직접 검증한 뒤 알리는 것이 중요해졌어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
+      "url": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "Vercel tui: 터미널 앱을 단일 실행 파일로",
+      "summary": "TypeScript로 만든 터미널 앱을 Node.js 없이 도는 실행 파일로 빌드할 수 있는 라이브러리예요. 공식 벤치마크에서 첫 화면까지 네이티브는 1.7ms, Node.js 24는 94ms였고 메모리는 각각 3.6MB, 101MB였어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+      "url": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "AI 시대 주니어 엔지니어를 위한 조언",
+      "summary": "AI로 구현 비용이 낮아져, 경력이 짧아도 작동하는 시제품으로 아이디어의 가치를 보여줄 수 있다는 글이에요. 목표를 먼저 파악하고 영향이 큰 아이디어 하나를 골라 주말에 만들어 보라고 권해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+      "url": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-23T03:01:41.295Z"
+    },
+    {
+      "title": "기술 소식은 덜 읽고 직접 검증하기",
+      "summary": "새 소식을 모두 따라가기보다 몇 주 뒤에도 이야기되는지 보고 읽자는 글이에요. '40배 빠름' 같은 주장은 일부만 잰 결과일 수 있으니 내 데이터로 확인해 보라고 권해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
+      "url": "https://news.hada.io/topic?id=39533&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-23T03:01:41.295Z"
+    }
+  ]
+}
