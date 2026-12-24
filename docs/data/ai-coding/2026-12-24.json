@@ -1,0 +1,108 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T03:01:17.823Z",
+  "summarizer": "claude",
+  "candidateCount": 35,
+  "headline": "Claude·OpenAI 거절 논란과 새 모델 GLM·Kimi 소식이에요",
+  "items": [
+    {
+      "title": "OpenAI, Persistent Mode 활용법 소개",
+      "summary": "OpenAI 개발자 경험 책임자 VB가 에이전트 코딩의 새 상호작용 방식 3가지를 이야기했어요. Persistent Mode, Skydive, Dots를 다뤄서, 에이전트에게 일을 맡기는 방식이 어떻게 바뀌는지 살펴볼 수 있어요.",
+      "tag": "코딩",
+      "source": "Latent Space",
+      "originalTitle": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "Claude 5.6, JSON 출력 보장 폐지 논란",
+      "summary": "Claude 5.6에서 JSON 출력 보장 기능이 없어지고, 실패해도 요금이 청구된다는 글이 화제였어요. AI 응답을 JSON으로 받는 앱이라면 형식 검사와 실패 처리를 확인해 보는 게 좋아요.",
+      "tag": "코딩",
+      "source": "Hacker News",
+      "originalTitle": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "discussion": "https://news.ycombinator.com/item?id=51022703",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "Claude 작업 거부에 이탈 선언 글 화제",
+      "summary": "한 사용자가 Claude가 작업을 막는 일이 심해졌다며 사용을 그만두겠다는 글을 올려 추천 1587개를 받았어요. 이 사용자는 공개 가중치 모델을 알아보기 시작했다고 해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "discussion": "https://news.ycombinator.com/item?id=51019938",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "OpenAI 모델도 거절이 늘었다는 경험담",
+      "summary": "한 사용자가 Daybreak를 켠 상태에서도 6.1-Sol이 보안 연습 문제(CTF) 풀이를 거절했다고 전했어요. 보안 관련 코드를 맡길 때는 모델이 중간에 멈출 수 있다는 점을 참고할 만해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "discussion": "https://news.ycombinator.com/item?id=51027707",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "GLM-5.4 가중치 공개",
+      "summary": "GLM-5.4 모델의 가중치가 공개됐어요. 직접 내려받아 돌릴 수 있는 모델의 선택지가 늘었어요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "discussion": "https://news.ycombinator.com/item?id=51023701",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "Moonshot, Kimi 3.2 Flash 발표",
+      "summary": "Moonshot의 Kimi 3.2 Flash가 Hacker News에서 추천 486개를 받았어요. 새 모델을 비교 중이라면 살펴볼 만해요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "discussion": "https://news.ycombinator.com/item?id=51019176",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "Mistral, 새 Max 등급 요금제 출시",
+      "summary": "Mistral이 새 Max 등급을 내놓았고, Vibe 사용량 1,800달러어치가 언급됐어요. 코딩 도구의 요금제를 비교할 때 참고할 수 있어요.",
+      "tag": "코딩",
+      "source": "Hacker News",
+      "originalTitle": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "discussion": "https://news.ycombinator.com/item?id=51014479",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "Boris Cherny의 '소프트웨어 특이점'",
+      "summary": "Claude Code를 만든 Boris Cherny는 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 지점에 들어서고 있다고 진단했어요. Anthropic에서 Claude가 작성한 코드 비중은 현재 거의 100%이고, 본인도 1년 넘게 코드를 직접 작성하지 않았다고 해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "우리는 소프트웨어 특이점에 진입하고 있다",
+      "url": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "Cloudflare, AI 학습 관련 문구 삭제",
+      "summary": "Cloudflare의 Responsible AI 페이지에서 LLM을 직접 학습시키지 않는다는 취지의 문구가 사라졌다는 지적이 나왔어요. Cloudflare에 데이터를 맡기고 있다면 약관과 정책을 확인해 보는 게 좋아요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "discussion": "https://news.ycombinator.com/item?id=51016411",
+      "at": "2026-12-24T03:01:17.823Z"
+    },
+    {
+      "title": "마우스 조작 전담 모델 Dexter-1",
+      "summary": "상위 모델이 할 일을 정하면 화면을 보며 클릭, 드래그, 스크롤을 수행하는 8억 파라미터 모델이에요. GPU와 네트워크가 충분히 빠르면 약 133ms마다 다음 동작을 예측해서, 화면을 직접 다루는 에이전트에 쓸 수 있어요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+      "url": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-24T03:01:17.823Z"
+    }
+  ]
+}

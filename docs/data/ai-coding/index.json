@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-24",
+    "count": 10,
+    "headline": "Claude·OpenAI 거절 논란과 새 모델 GLM·Kimi 소식이에요"
+  },
+  {
     "date": "2026-12-23",
     "count": 10,
     "headline": "Codex 새 버전과 Claude 5.6 출시, 안전 제한에는 반발이 나와요"
@@ -293,10 +298,5 @@
     "date": "2026-10-26",
     "count": 7,
     "headline": "LLM 가격 인하와 Codex 개발 뒷이야기, 에이전트 도구 소식"
-  },
-  {
-    "date": "2026-10-25",
-    "count": 6,
-    "headline": "Kimi 3.1 Pro 공개, AI 코드 이해 확인 도구 등장"
   }
 ]
