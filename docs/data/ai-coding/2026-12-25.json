@@ -1,0 +1,102 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T03:02:08.084Z",
+  "summarizer": "claude",
+  "candidateCount": 44,
+  "headline": "Codex에 소리 생성 추가, anacron 백도어도 발견됐어요",
+  "items": [
+    {
+      "title": "ChatGPT·Codex에 Sound 도입",
+      "summary": "텍스트로 효과음, 환경음, 연주곡, 음성을 만들어 게임·영상·애니메이션에 입힐 수 있게 됐어요. GPT-6.3 Astra는 영상과 소리를 함께 이해해 화면 움직임에 효과음을 맞출 수 있다고 해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+      "url": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "Codex, 코드 작곡 요청 거절",
+      "summary": "한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 MIDI, 악보, 코드로 새 곡을 만드는 요청을 거절해요. 직접 만든 작곡 엔진을 Codex와 함께 쓰던 작업 방식에 영향이 있을 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+      "url": "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "anacron에 숨은 백도어 발견",
+      "summary": "Google 보안팀이 Debian의 anacron 2.3-46~2.3-53 패키지에서 백도어를 발견했어요. 특정 페이로드를 root 권한으로 실행할 수 있으니, 해당 버전을 쓰는 서버가 있다면 확인이 필요해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
+      "url": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "Homefield: 내 저장소로 에이전트 평가",
+      "summary": "git 히스토리에서 테스트가 있는 커밋을 뽑아 코딩 에이전트의 벤치마크 과제로 바꿔주는 CLI예요. 공개 리더보드 대신 내 코드 기준으로 Claude Code, Codex 등을 비교해 볼 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+      "url": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "사람의 코드 리뷰는 사라질까",
+      "summary": "Greptile CEO Daksh Gupta의 인터뷰예요. 고객들이 Greptile보다 먼저 봇에게 PR 병합 권한을 줬다는 이야기를 다뤄, AI 리뷰를 어디까지 맡길지 생각해 볼 만해요.",
+      "tag": "읽을거리",
+      "source": "Latent Space",
+      "originalTitle": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "AI 연구소의 에이전트 감독 방식",
+      "summary": "OpenAI, Anthropic, Thinking Machines가 다음 모델 개발을 돕는 에이전트를 어떻게 감독하는지 정리한 글이에요. 에이전트에게 일을 맡기는 개발자에게 참고가 될 수 있어요.",
+      "tag": "읽을거리",
+      "source": "Latent Space",
+      "originalTitle": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "Neutrino-2: 4.8GB 추론 모델",
+      "summary": "26B 규모의 추론 모델을 4.8GB에 담았다고 소개한 Neutrino-2가 Hacker News에서 717표를 받았어요. 작은 용량으로 모델을 직접 돌리려는 개발자가 살펴볼 만해요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "discussion": "https://news.ycombinator.com/item?id=51033885",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "Freefall: 음성으로 컴퓨터 조작",
+      "summary": "화면을 보며 음성이나 텍스트 지시를 대신 수행하는 오픈소스 에이전트로, 원하는 AI 모델을 쓸 수 있어요. 스크롤, 탭 전환처럼 자주 쓰는 명령은 모델 호출 없이 약 1ms에 처리한다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+      "url": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "Kyber: PostgreSQL 실시간 구독",
+      "summary": "SELECT 쿼리를 구독하면 추가·변경·삭제된 결과만 받는 PostgreSQL 확장이에요. 별도 동기화 서버나 폴링 없이 앱에 실시간 화면을 만들 수 있어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
+      "url": "https://news.hada.io/topic?id=39651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    },
+    {
+      "title": "Mirage: 22MB 비전 모델",
+      "summary": "사진에서 사물의 위치와 윤곽, 글자, 공간 관계를 읽어 구조화된 데이터로 돌려주는 약 22MB 모델이에요. 문자 인식은 라틴 문자만 지원해서 한글은 읽지 못해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+      "url": "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-25T03:02:08.084Z"
+    }
+  ]
+}

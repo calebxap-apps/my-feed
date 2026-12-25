@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-25",
+    "count": 10,
+    "headline": "Codex에 소리 생성 추가, anacron 백도어도 발견됐어요"
+  },
+  {
     "date": "2026-12-24",
     "count": 10,
     "headline": "Claude·OpenAI 거절 논란과 새 모델 GLM·Kimi 소식이에요"
@@ -293,10 +298,5 @@
     "date": "2026-10-27",
     "count": 8,
     "headline": "Claude Code 새 기능과 GPT-6.1 Terra 공개 소식"
-  },
-  {
-    "date": "2026-10-26",
-    "count": 7,
-    "headline": "LLM 가격 인하와 Codex 개발 뒷이야기, 에이전트 도구 소식"
   }
 ]
