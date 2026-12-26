@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-26",
+    "count": 10,
+    "headline": "Opus 5.6의 과도한 규칙 집착과 anacron 백도어 소식"
+  },
+  {
     "date": "2026-12-25",
     "count": 10,
     "headline": "Codex에 소리 생성 추가, anacron 백도어도 발견됐어요"
@@ -293,10 +298,5 @@
     "date": "2026-10-28",
     "count": 10,
     "headline": "Codex에 GPT-6.1 Terra 추가, Cursor Agent SDK 공개"
-  },
-  {
-    "date": "2026-10-27",
-    "count": 8,
-    "headline": "Claude Code 새 기능과 GPT-6.1 Terra 공개 소식"
   }
 ]
