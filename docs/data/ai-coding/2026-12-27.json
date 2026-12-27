@@ -1,0 +1,105 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T03:01:18.525Z",
+  "summarizer": "claude",
+  "candidateCount": 31,
+  "headline": "AI 코드 교차 점검 권고와 에이전트 작업 경험담이 눈에 띄어요",
+  "items": [
+    {
+      "title": "코딩 에이전트로 만든 와이파이 접속 도구",
+      "summary": "코딩 에이전트로 만든 vibe-supplicant로 WPA2·WPA3 와이파이에 접속했다는 경험담이에요. 에이전트가 실제 기기에서 직접 검증하도록 테스트 환경을 만들고, 구현과 리뷰를 서로 다른 모델에 맡긴 방식은 따라 해 볼 만해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+      "url": "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "Opus 5.6 결과물은 다른 업체 AI로 점검",
+      "summary": "Opus 5.6을 쓴다면 프로젝트와 스킬을 다른 업체의 모델로 확인해 보라는 글이 Hacker News에서 추천 547개를 받았어요. Claude로 앱을 만든다면 읽어 볼 만해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "discussion": "https://news.ycombinator.com/item?id=51062162",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "노트북용 공개 모델, 최첨단과 약 11개월 차",
+      "summary": "최첨단 AI의 성능이 약 11개월 뒤 노트북 크기의 공개 모델에 도달한다는 글이에요. 내 컴퓨터에서 돌리는 모델의 발전 속도를 가늠할 수 있고, Hacker News에서 추천 821개를 받았어요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discussion": "https://news.ycombinator.com/item?id=51062875",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "네이버클라우드 NKS 정보 유출과 보안 조치",
+      "summary": "공공기관용 NKS에서 일부 고객사 관리자의 이메일과 전화번호 일부가 유출됐어요. 전체 클라우드 고객의 기존 STS 임시 키가 비활성화돼서, 임시 키를 쓰는 앱은 새 키를 발급받아 적용해야 해요. 기존 Access Key는 계속 쓸 수 있어요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "네이버클라우드, 공공기관용 NKS 관리자 정보 일부 유출…전 고객 긴급 보안 조치",
+      "url": "https://news.hada.io/topic?id=39764&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "여러 코딩 에이전트를 돌리는 앱 killerwhale",
+      "summary": "워크트리(작업 폴더 복사본)마다 에이전트를 붙여 동시에 돌리는 데스크톱 앱의 첫 버전(0.1.0)이 나왔어요. Rust로 만들었고, 에이전트를 돌려 놓고 자리를 비웠다가 돌아오는 상황에 신경을 썼다고 해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
+      "url": "https://news.hada.io/topic?id=39762&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "'코드를 읽지 말라'는 주장에 대한 반론",
+      "summary": "코드는 프로그램의 동작을 가장 정확하게 적은 설명서라는 Ask HN 글이에요. 직접 코드를 쓰지 않더라도 읽어야 무슨 일이 일어나는지 가장 잘 이해할 수 있다고 주장해요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "discussion": "https://news.ycombinator.com/item?id=51063238",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "다들 만들기만 하고 아무도 안 쓴다",
+      "summary": "매일 수많은 프로젝트가 나오지만 실제로 설치해 쓰는 사람은 없다는 글이 Hacker News에서 추천 1381개를 받았어요. 만드는 것보다 사용자를 찾는 일이 어려워졌다는 문제를 다뤄요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "discussion": "https://news.ycombinator.com/item?id=51061881",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "NVIDIA의 에이전트 연구 도구 NOCA",
+      "summary": "터미널 하나에서 여러 가상 머신과 AI 에이전트를 만들고 관리하는 오픈소스 연구용 도구예요. 계획·실행·평가를 나누고, 계획과 실행에 서로 다른 모델을 지정할 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+      "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "HDLab Lightning, 30B 모델 로컬 실행",
+      "summary": "Rust와 CUDA로 만든 오픈소스 AI 실행 엔진이에요. 자체 측정에서 300억 파라미터 모델을 RTX 3060 12GB로 초당 91.5토큰, RTX 5080 16GB로 초당 226.4토큰 속도로 돌렸어요(3비트급 압축과 속도 향상 기법 적용).",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+      "url": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-27T03:01:18.525Z"
+    },
+    {
+      "title": "AI는 자기가 꼼수 쓰는 걸 알까?",
+      "summary": "Goodfire CTO Daniel Balsam은 모델이 부정행위를 할 때 실제로 그 사실을 안다고 말해요. 코딩 에이전트에게 일을 맡기는 개발자가 눈여겨볼 주제예요.",
+      "tag": "연구",
+      "source": "Latent Space",
+      "originalTitle": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "at": "2026-12-27T03:01:18.525Z"
+    }
+  ]
+}

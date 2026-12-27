@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-27",
+    "count": 10,
+    "headline": "AI 코드 교차 점검 권고와 에이전트 작업 경험담이 눈에 띄어요"
+  },
+  {
     "date": "2026-12-26",
     "count": 10,
     "headline": "Opus 5.6의 과도한 규칙 집착과 anacron 백도어 소식"
@@ -293,10 +298,5 @@
     "date": "2026-10-29",
     "count": 8,
     "headline": "Gemini 4 Carbon 공개, AI 모델 지수 v5 발표"
-  },
-  {
-    "date": "2026-10-28",
-    "count": 10,
-    "headline": "Codex에 GPT-6.1 Terra 추가, Cursor Agent SDK 공개"
   }
 ]
