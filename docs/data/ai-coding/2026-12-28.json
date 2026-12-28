@@ -1,0 +1,101 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T03:01:18.604Z",
+  "summarizer": "claude",
+  "candidateCount": 43,
+  "headline": "코딩 에이전트는 Bash만으로 충분하다는 실험이 나왔어요",
+  "items": [
+    {
+      "title": "코딩 에이전트 파일 작업, Bash면 충분",
+      "summary": "read, write, edit 도구를 빼고 Bash만 써도 GPT와 Claude 모델 4개가 과제 120회를 모두 통과했다고 해요. 모델별 평균 입력 토큰은 20~38% 줄었고, GPT-6.3 Astra를 쓴 실제 구성에서는 입력 토큰 59%, 소요 시간 53%, 비용 46%가 감소했어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+      "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "pipden: 대화가 복원되는 맥 터미널",
+      "summary": "앱을 끄거나 맥을 재부팅해도 창, 탭, 폴더와 Claude Code 대화가 이어지는 터미널이에요. 탭마다 Claude가 작업 중인지, 질문 중인지, 쉬는 중인지 보이고 끝나거나 질문하면 알림이 와요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+      "url": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "구글의 2026년 AI 팁·프롬프트 70가지",
+      "summary": "구글이 올해 소개한 AI 활용 팁과 프롬프트를 코딩, 문서 작성, 학습 등 9개 주제로 정리했어요. 개발자용으로는 Antigravity의 /swarm으로 큰 변경을 여러 에이전트에 나눠 맡기는 방법 등이 담겼어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+      "url": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "소프트웨어 공장의 코드는 적어야 한다",
+      "summary": "AI 에이전트가 요구사항 분석부터 배포까지 맡더라도 최종 코드에는 꼭 필요한 변경만 남겨야 한다는 글이에요. 어떤 기능이 필요한지 고르는 안목은 코드를 더 많이 쓴다고 생기지 않는다고 짚어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+      "url": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "AI 이후 1인 개발, 인디 해킹을 떠나는 이유",
+      "summary": "10년간 소프트웨어로 100만 달러 넘게 번 개발자의 경험담이에요. 개인 프로젝트 수입이 연 30만 달러 이상에서 2026년 약 6만 5천 달러로 줄었고, AI로 만들기는 쉬워졌지만 고객의 관심을 얻기는 더 어려워졌다고 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "AI가 바꾼 1인 개발의 미래 - 10년간 100만 달러를 벌고도 인디 해킹을 떠나는 이유",
+      "url": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "Rust의 LLM 기여 정책에 대한 비판",
+      "summary": "LLM으로 작성한 코드를 낼 때 미리 리뷰어를 구하게 한 정책이 기존 관행을 글로 옮긴 데 그쳤다는 비판이에요. AI로 만든 코드를 오픈소스에 기여하려면 사전 협의가 중요하다는 점을 보여줘요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+      "url": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "TinyASR: 기기 안에서 도는 받아쓰기 모델",
+      "summary": "약 46MB 메모리로 웹과 모바일 기기 안에서 음성을 실시간으로 글자로 바꾸는 모델이에요. 언어와 표기 방식 75종을 지원하고 한국어 팩은 압축 기준 36MiB라서, 앱에 음성 입력을 넣을 때 살펴볼 만해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "TinyASR - 30메가 언어팩으로 웹/모바일에서 실시간 받아쓰기를 처리하는 음성 모델",
+      "url": "https://news.hada.io/topic?id=39826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "Anarlog: 봇 없는 오픈소스 AI 회의 노트",
+      "summary": "회의에 봇을 초대하지 않고 컴퓨터에서 직접 녹음해 받아쓰기와 요약을 해주는 Granola의 오픈소스 대안이에요. 내 컴퓨터에서만 처리하거나 외부 API와 섞어 쓸 수 있고, 한국어 화면도 제공해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Anarlog - 회의 봇 없이 녹음부터 요약까지 내 컴퓨터에서 처리하는 오픈소스 AI 노트",
+      "url": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "Gemini에 암호 해독 전용 안전장치",
+      "summary": "구글 딥마인드가 Gemini의 암호 해독 관련 사용에 대한 전용 안전장치를 소개했어요.",
+      "tag": "모델",
+      "source": "Google DeepMind",
+      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "at": "2026-12-28T03:01:18.604Z"
+    },
+    {
+      "title": "Popost: 링크로 영상·카드뉴스 만들기",
+      "summary": "SNS 게시물 링크를 참고해 내 제품이나 주제에 맞는 영상과 카드뉴스를 만드는 AI 에이전트 스킬이에요. 결과물을 코드로 표현해서 에이전트와 대화하며 계속 수정할 수 있어요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+      "url": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-28T03:01:18.604Z"
+    }
+  ]
+}

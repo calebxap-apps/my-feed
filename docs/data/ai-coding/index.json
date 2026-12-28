@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-28",
+    "count": 10,
+    "headline": "코딩 에이전트는 Bash만으로 충분하다는 실험이 나왔어요"
+  },
+  {
     "date": "2026-12-27",
     "count": 10,
     "headline": "AI 코드 교차 점검 권고와 에이전트 작업 경험담이 눈에 띄어요"
@@ -293,10 +298,5 @@
     "date": "2026-10-30",
     "count": 8,
     "headline": "Claude Code·Codex 업데이트와 Gemini 4 Carbon 소식"
-  },
-  {
-    "date": "2026-10-29",
-    "count": 8,
-    "headline": "Gemini 4 Carbon 공개, AI 모델 지수 v5 발표"
   }
 ]
