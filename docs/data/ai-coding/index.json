@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-29",
+    "count": 9,
+    "headline": "Claude Desktop 숨은 기기 검사 논란과 Ansible 저장소 침해 소식"
+  },
+  {
     "date": "2026-12-28",
     "count": 10,
     "headline": "코딩 에이전트는 Bash만으로 충분하다는 실험이 나왔어요"
@@ -293,10 +298,5 @@
     "date": "2026-10-31",
     "count": 5,
     "headline": "Claude Code 새 기능과 확장 프로그램 백도어 소식"
-  },
-  {
-    "date": "2026-10-30",
-    "count": 8,
-    "headline": "Claude Code·Codex 업데이트와 Gemini 4 Carbon 소식"
   }
 ]
