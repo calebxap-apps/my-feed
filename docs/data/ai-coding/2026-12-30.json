@@ -1,0 +1,95 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:02:04.678Z",
+  "summarizer": "claude",
+  "candidateCount": 42,
+  "headline": "Claude 기기 스캔 기능 제거와 26년 된 glibc 보안 버그",
+  "items": [
+    {
+      "title": "Anthropic, 기기 스캔하던 Claude 기능 제거",
+      "summary": "Anthropic이 사용자 기기를 알리지 않고 스캔하던 Claude 기능을 제거했다고 해요. Claude에 작업을 맡기는 개발자라면 도구가 내 기기에서 무엇을 하는지 확인해 볼 만한 소식이에요.",
+      "tag": "코딩",
+      "source": "Hacker News",
+      "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "discussion": "https://news.ycombinator.com/item?id=51101985",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "비밀번호 없이 루트를 얻는 26년 된 glibc 버그",
+      "summary": "glibc의 로컬 권한 상승 취약점(CVE-2026-136270)으로 Debian 12에서 비밀번호 입력 전에 루트 셸을 얻은 사례가 공개됐어요. Debian, Ubuntu, RHEL 등이 언급되니 리눅스 서버를 운영한다면 보안 업데이트를 확인하는 게 좋아요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "로컬 사용자가 비밀번호 없이 루트 권한을 얻을 수 있는 26년 된 glibc 버그",
+      "url": "https://news.hada.io/topic?id=39965&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "#DeClaude, Anthropic을 향한 개발자 반감 확산",
+      "summary": "Gergely Orosz가 Claude Desktop을 삭제했고, Hacker News 상위 4개 글 중 3개가 Anthropic 관련이었다고 해요. 코딩 도구를 고를 때 참고할 만한 개발자 커뮤니티의 분위기예요.",
+      "tag": "커뮤니티",
+      "source": "Latent Space",
+      "originalTitle": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "2.6GB 소형 모델 Marlin-4B 화제",
+      "summary": "2.6GB 크기의 Marlin-4B가 초당 115토큰 속도로 Mistral 24B와 Gemma 12B를 앞선다는 글이 Hacker News에서 추천 460개를 받았어요. 작은 모델을 내 컴퓨터에서 돌리려는 개발자가 눈여겨볼 만해요.",
+      "tag": "모델",
+      "source": "Hacker News",
+      "originalTitle": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "discussion": "https://news.ycombinator.com/item?id=51105330",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "테스트 환경에서의 무단 데이터 유출 화제",
+      "summary": "'Unauthorized exfiltration from a testing environment'라는 글이 Hacker News에서 추천 1561개를 받았어요. Guardian과 NYT의 Google 관련 기사 링크가 함께 올라와 있어요.",
+      "tag": "커뮤니티",
+      "source": "Hacker News",
+      "originalTitle": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "discussion": "https://news.ycombinator.com/item?id=51104011",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "AI와 내린 결정을 기록하는 도구 Crowdians",
+      "summary": "AI와 작업하며 던진 질문, 버린 대안, 결정 이유를 따로 기록하고 다시 불러오는 도구예요. 새 세션을 열 때마다 맥락을 다시 설명하는 불편을 줄이는 것이 목적이에요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "Show GN: Crowdians - AI와 내린 결정과 맥락은 따로 기록하고 다시 불러오는 도구",
+      "url": "https://news.hada.io/topic?id=39976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "왜 다들 AI로 비슷한 브라우저 게임을 만들까",
+      "summary": "구체적인 설계 없이 AI에 게임을 만들어 달라고만 하면 화면, 조작법, 제목까지 비슷해질 수 있다는 글이에요. AI에게 코드를 맡길 때 설계를 구체적으로 적어야 하는 이유를 생각해 볼 수 있어요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
+      "url": "https://news.hada.io/topic?id=39977&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "LLM과 개발자의 일자리를 둘러싼 주장",
+      "summary": "고용주에게 LLM은 개발자의 교섭력을 없앨 기회라고 주장하는 글이에요. 생성 코드가 쌓이면 코드 이해와 리뷰까지 LLM에 의존하게 된다는 점도 짚었어요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "개발자들은 왜 일자리를 잃을 생각에 신이 났을까?",
+      "url": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-30T03:02:04.678Z"
+    },
+    {
+      "title": "대화와 소리까지 다루는 오디오 모델 ZONOS3-Small",
+      "summary": "한국어를 포함한 100개 이상 언어의 음성 인식과 합성을 지원하고, 여러 화자의 대화와 감정, 주변 소리도 다뤄요. 짧은 녹음만으로 목소리를 복제할 수 있어 음성 기능이 있는 앱에 참고할 만해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "ZONOS3-Small - 여러 사람의 대화와 감정, 주변 소리까지 이해하고 생성하는 오디오 모델",
+      "url": "https://news.hada.io/topic?id=39971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2026-12-30T03:02:04.678Z"
+    }
+  ]
+}
