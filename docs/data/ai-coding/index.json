@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-02",
+    "count": 10,
+    "headline": "Codex 데이터 전송 논란과 AI 업체 종속 줄이는 법"
+  },
+  {
     "date": "2027-01-01",
     "count": 9,
     "headline": "AI 데스크톱 앱 데이터 전송 논란과 Grok 5 공개"
@@ -293,10 +298,5 @@
     "date": "2026-11-04",
     "count": 8,
     "headline": "Claude Code 2.1.318 업데이트와 Codex 학습 설정 논란"
-  },
-  {
-    "date": "2026-11-03",
-    "count": 7,
-    "headline": "Claude Code v2.1.317 업데이트와 에이전트 개발 원칙이 나왔어요"
   }
 ]

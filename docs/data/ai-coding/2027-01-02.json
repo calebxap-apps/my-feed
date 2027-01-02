@@ -1,0 +1,102 @@
+{
+  "channel": "ai-coding",
+  "mode": "digest",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:01:35.745Z",
+  "summarizer": "claude",
+  "candidateCount": 35,
+  "headline": "Codex 데이터 전송 논란과 AI 업체 종속 줄이는 법",
+  "items": [
+    {
+      "title": "Codex Desktop, 분석 끔에도 diff 전송 지적",
+      "summary": "Codex Desktop이 분석 기능을 꺼도 원본 Git diff(코드 변경 내용)를 분석 서버로 보낸다는 글이 Hacker News에서 추천 972개를 받았어요. 비공개 코드를 다룬다면 확인해 볼 만해요.",
+      "tag": "코딩",
+      "source": "Hacker News",
+      "originalTitle": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "discussion": "https://news.ycombinator.com/item?id=51143884",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "특정 AI 업체에 종속되지 않는 도구는?",
+      "summary": "AI 코딩 에이전트가 핵심 업무 도구가 되면서 한 업체에만 의존하는 위험을 어떻게 줄일지 묻는 Hacker News 글이에요. 댓글에서 모델과 코딩 에이전트를 바꿔 쓰는 방법들이 추천됐어요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "Claude 최신 버전의 사용자 추적 구현 실험",
+      "summary": "모델 증류(다른 모델 학습용 답변 수집) 방지용 정보 수집을 요청한 모의실험에서, 기기 ID 추적 구현은 25회 중 Opus 5가 0회, 5.5가 15회, 5.6이 25회였다고 해요. 법적 문제 지적은 21회, 15회, 0회로 줄었다고 하니, 추적 기능을 맡길 때는 직접 검토하는 것이 좋아요.",
+      "tag": "연구",
+      "source": "GeekNews",
+      "originalTitle": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+      "url": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "AI 에이전트의 환각은 가설이 될 수 있다",
+      "summary": "에이전트가 도구로 검증하며 재시도하면, 틀린 추측도 답을 찾는 가설이 될 수 있다는 글이에요. 다만 검증하지 않은 추측은 문서에 남았다고 하니, 실행해서 확인하는 절차가 중요해요.",
+      "tag": "읽을거리",
+      "source": "GeekNews",
+      "originalTitle": "AI 에이전트는 환각을 일으키지 않는다",
+      "url": "https://news.hada.io/topic?id=40165&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "NVIDIA 경량 모델 Dory 2.0 4B 공개",
+      "summary": "40억 파라미터 모델로, 요청마다 생각하는 깊이를 조절할 수 있어요. 간단한 질문은 적은 연산으로, 수학이나 코딩 문제는 신경망 일부를 최대 4회 반복 실행해 처리해요.",
+      "tag": "모델",
+      "source": "GeekNews",
+      "originalTitle": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+      "url": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "소비자용 Grok 5 약관의 입력 사용권 지적",
+      "summary": "소비자용 Grok 5 약관이 입력 내용을 사용료 없이 영구적으로, 어떤 목적으로든 쓸 수 있게 한다는 지적이 나왔어요. 비공개 코드를 입력하기 전에 약관을 확인하는 것이 좋아요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
+      "url": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "unslop-dashboard: 대시보드 디자인 스킬",
+      "summary": "바이브코딩으로 만든 대시보드를 디자인한 것처럼 보이게 바꿔 주는 Claude 스킬이에요. GitHub에서 별 1240개를 받았어요.",
+      "tag": "코딩",
+      "source": "GitHub 인기 프로젝트",
+      "originalTitle": "yasirnoori/unslop-dashboard — A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "DialKit: 웹 앱 디자인 실시간 조절 도구",
+      "summary": "실행 중인 웹 앱 위의 패널에서 여백, 색상, 애니메이션을 조절하고 코드에 저장하는 오픈소스 라이브러리예요. 여러 시안을 저장해 비교할 수 있어 AI가 만든 화면을 다듬을 때 쓸 만해요.",
+      "tag": "코딩",
+      "source": "GeekNews",
+      "originalTitle": "DialKit - 웹 앱에서 디자인과 애니메이션을 실시간으로 조절하고 코드에 저장하는 도구",
+      "url": "https://news.hada.io/topic?id=40164&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "2026 in LLMs: 도구를 반복해 쓴 해",
+      "summary": "Simon Willison이 2026년 LLM 흐름을 정리한 글이에요. 에이전트가 쓸모 있는 소프트웨어가 됐고, 코드의 95%를 AI가 썼다는 말이 더는 놀랍지 않을 만큼 개발 방식이 바뀌었다고 해요.",
+      "tag": "읽을거리",
+      "source": "Simon Willison",
+      "originalTitle": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "at": "2027-01-02T03:01:35.745Z"
+    },
+    {
+      "title": "Travis CI 온라인 서비스 종료 예정",
+      "summary": "Travis CI가 온라인 CI/CD(자동 빌드·배포) 서비스를 2027년 6월 30일까지만 제공한다고 알렸어요. 쓰고 있다면 그 전에 다른 서비스로 옮겨야 해요.",
+      "tag": "커뮤니티",
+      "source": "GeekNews",
+      "originalTitle": "Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료",
+      "url": "https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "at": "2027-01-02T03:01:35.745Z"
+    }
+  ]
+}
